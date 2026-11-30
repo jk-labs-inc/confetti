@@ -146,9 +146,9 @@ const VotingActionBar: FC<VotingActionBarProps> = ({ entryPreview, isVotingClose
 
   const [showAddFunds, setShowAddFunds] = useState(false);
 
-  const onVote = async (amountOfVotes: number) => {
+  const onVote = async (quotedVotes: number) => {
     try {
-      await castVotes(amountOfVotes);
+      const { amountOfVotes } = await castVotes(quotedVotes);
       if (pickedProposal) onVoteSuccess?.({ proposalId: pickedProposal, amountOfVotes });
     } catch {
     } finally {

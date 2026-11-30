@@ -1,4 +1,5 @@
 import { SuccessToastConfig } from "@components/UI/Toast/types";
+import type { VoteCurrency } from "lib/voteCurrency";
 
 export enum TransactionOverlayFlow {
   ENTRY = "entry",
@@ -37,6 +38,15 @@ export interface TransactionOverlayStep {
 }
 
 export type TransactionOverlaySuccessMeta = Pick<SuccessToastConfig, "id" | "dataAttributes">;
+
+export interface TransactionOverlayPriceChange {
+  voteCurrency: VoteCurrency;
+  spend: string;
+  previousVotes: number;
+  votes: number;
+  previousPricePerVote: string;
+  pricePerVote: string;
+}
 
 export interface TransactionOverlayVoteShare {
   entryTitle?: string;

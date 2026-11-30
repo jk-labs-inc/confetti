@@ -1,7 +1,7 @@
 import AddFunds from "@components/AddFunds";
 import InlineTransactionOverlay from "@components/UI/TransactionOverlay/Inline";
 import { TransactionOverlayTextSize } from "@components/UI/TransactionOverlay/types";
-import { isInlineOverlayInFlow, useTransactionOverlayStore } from "@components/UI/TransactionOverlay/store";
+import { isInlineOverlayInFlow, txOverlay, useTransactionOverlayStore } from "@components/UI/TransactionOverlay/store";
 import { useRunAfterOverlayDismissed } from "@components/UI/TransactionOverlay/useRunAfterOverlayDismissed";
 import VotingWidget, { VotingWidgetStyle } from "@components/Voting";
 import EntryPreviewHeader from "@components/Voting/components/EntryPreviewHeader";
@@ -89,6 +89,7 @@ const VotingSidebar: FC<VotingSidebarProps> = ({ layout = VotingWidgetLayout.reg
   });
 
   useEffect(() => {
+    txOverlay.withdrawPriceRetry();
     goToVote();
   }, [pickedProposal, goToVote]);
 

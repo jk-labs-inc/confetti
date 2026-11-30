@@ -3,6 +3,7 @@ import {
   TransactionOverlayFlow,
   TransactionOverlayPhase,
   TransactionOverlayPlacement,
+  TransactionOverlayPriceChange,
   TransactionOverlayStep,
   TransactionOverlaySuccessMeta,
   TransactionOverlayVoteShare,
@@ -14,6 +15,7 @@ export interface TransactionOverlayState {
   flow: TransactionOverlayFlow;
   phase: TransactionOverlayPhase;
   errorMessage: string;
+  priceChange: TransactionOverlayPriceChange | null;
   steps: TransactionOverlayStep[];
   successMeta: TransactionOverlaySuccessMeta | null;
   voteShare: TransactionOverlayVoteShare | null;
@@ -25,10 +27,19 @@ export const useTransactionOverlayStore = create<TransactionOverlayState>(() => 
   flow: TransactionOverlayFlow.ENTRY,
   phase: TransactionOverlayPhase.SIGNING,
   errorMessage: "",
+  priceChange: null,
   steps: [],
   successMeta: null,
   voteShare: null,
 }));
+
+let settlePriceRetryOffer: ((isAccepted: boolean) => void) | null = null;
+
+const closePriceRetryOffer = (isAccepted: boolean) => {
+  const settle = settlePriceRetryOffer;
+  settlePriceRetryOffer = null;
+  settle?.(isAccepted);
+};
 
 type TransactionOverlayUpdate =
   | Partial<TransactionOverlayState>
@@ -49,10 +60,13 @@ const toInitialSteps = (labels: string[]): TransactionOverlayStep[] =>
 export const isInlineOverlayShowing = (state: TransactionOverlayState): boolean =>
   state.isOpen && state.placement === TransactionOverlayPlacement.INLINE;
 
+const isOfferingPriceRetry = (state: TransactionOverlayState): boolean =>
+  state.phase === TransactionOverlayPhase.ERROR && state.priceChange !== null;
+
 export const isInlineOverlayInFlow = (state: TransactionOverlayState): boolean =>
   isInlineOverlayShowing(state) &&
   state.flow === TransactionOverlayFlow.VOTE &&
-  state.phase === TransactionOverlayPhase.SUCCESS;
+  (state.phase === TransactionOverlayPhase.SUCCESS || isOfferingPriceRetry(state));
 
 export const txOverlay = {
   isShowing: (flow: TransactionOverlayFlow) => {
@@ -61,12 +75,14 @@ export const txOverlay = {
   },
 
   start: (flow: TransactionOverlayFlow, options?: { steps?: string[]; placement?: TransactionOverlayPlacement }) => {
+    closePriceRetryOffer(false);
     useTransactionOverlayStore.setState({
       isOpen: true,
       placement: options?.placement ?? TransactionOverlayPlacement.FULLSCREEN,
       flow,
       phase: TransactionOverlayPhase.SIGNING,
       errorMessage: "",
+      priceChange: null,
       successMeta: null,
       voteShare: null,
       steps: toInitialSteps(options?.steps ?? []),
@@ -95,10 +111,34 @@ export const txOverlay = {
   },
 
   fail: (message: string) => {
-    setIfOpen({ phase: TransactionOverlayPhase.ERROR, errorMessage: message });
+    closePriceRetryOffer(false);
+    setIfOpen({ phase: TransactionOverlayPhase.ERROR, errorMessage: message, priceChange: null });
+  },
+
+  offerPriceRetry: (priceChange: TransactionOverlayPriceChange): Promise<boolean> => {
+    closePriceRetryOffer(false);
+    if (!useTransactionOverlayStore.getState().isOpen) return Promise.resolve(false);
+
+    useTransactionOverlayStore.setState({ phase: TransactionOverlayPhase.ERROR, errorMessage: "", priceChange });
+
+    return new Promise(resolve => {
+      settlePriceRetryOffer = resolve;
+    });
+  },
+
+  acceptPriceRetry: () => {
+    if (!settlePriceRetryOffer) return;
+
+    setIfOpen({ phase: TransactionOverlayPhase.SIGNING, steps: [], priceChange: null });
+    closePriceRetryOffer(true);
   },
 
   dismiss: () => {
     useTransactionOverlayStore.setState({ isOpen: false });
+    closePriceRetryOffer(false);
+  },
+
+  withdrawPriceRetry: () => {
+    if (isOfferingPriceRetry(useTransactionOverlayStore.getState())) txOverlay.dismiss();
   },
 };

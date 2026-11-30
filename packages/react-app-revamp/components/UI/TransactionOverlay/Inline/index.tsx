@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useAnimate } from "motion/react";
+import { motion } from "motion/react";
 import { FC, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useShallow } from "zustand/shallow";
 import OverlayScene from "../components/OverlayScene";
@@ -8,6 +8,8 @@ import { VOTE_FLOW_TRACKING_ID } from "../constants";
 import { isInlineOverlayInFlow, isInlineOverlayShowing, txOverlay, useTransactionOverlayStore } from "../store";
 import { TransactionOverlayFlow, TransactionOverlayPlacement, TransactionOverlayTextSize } from "../types";
 import { useOverlayLifecycle } from "../useOverlayLifecycle";
+
+const IN_FLOW_RESIZE_TIMING: KeyframeAnimationOptions = { duration: 400, easing: "cubic-bezier(0.22, 1, 0.36, 1)" };
 
 interface InlineTransactionOverlayProps {
   className?: string;
@@ -20,7 +22,7 @@ const InlineTransactionOverlay: FC<InlineTransactionOverlayProps> = ({
   inFlowClassName = "",
   textSize = TransactionOverlayTextSize.REGULAR,
 }) => {
-  const { isOpen, placement, flow, phase, errorMessage, steps, successMeta, voteShare, isInFlow } =
+  const { isOpen, placement, flow, phase, errorMessage, priceChange, steps, successMeta, voteShare, isInFlow } =
     useTransactionOverlayStore(
       useShallow(state => ({
         isOpen: state.isOpen,
@@ -28,6 +30,7 @@ const InlineTransactionOverlay: FC<InlineTransactionOverlayProps> = ({
         flow: state.flow,
         phase: state.phase,
         errorMessage: state.errorMessage,
+        priceChange: state.priceChange,
         steps: state.steps,
         successMeta: state.successMeta,
         voteShare: state.voteShare,
@@ -38,7 +41,7 @@ const InlineTransactionOverlay: FC<InlineTransactionOverlayProps> = ({
   const [isExiting, setIsExiting] = useState(false);
   const wasVisibleRef = useRef(false);
   const coverHeightRef = useRef<number | null>(null);
-  const [scope, animate] = useAnimate<HTMLDivElement>();
+  const scope = useRef<HTMLDivElement>(null);
 
   useOverlayLifecycle({ isVisible, phase, flow });
 
@@ -68,16 +71,10 @@ const InlineTransactionOverlay: FC<InlineTransactionOverlayProps> = ({
     const to = el.offsetHeight;
     if (from === to) return;
 
-    const controls = animate(el, { height: [from, to] }, { duration: 0.4, ease: [0.22, 1, 0.36, 1] });
-    controls.then(() => {
-      el.style.height = "";
-    });
+    const resize = el.animate([{ height: `${from}px` }, { height: `${to}px` }], IN_FLOW_RESIZE_TIMING);
 
-    return () => {
-      controls.stop();
-      el.style.height = "";
-    };
-  }, [isInFlow, animate, scope]);
+    return () => resize.cancel();
+  }, [isInFlow]);
 
   if (!isVisible && !isExiting) return null;
 
@@ -100,6 +97,7 @@ const InlineTransactionOverlay: FC<InlineTransactionOverlayProps> = ({
         flow={flow}
         phase={phase}
         errorMessage={errorMessage}
+        priceChange={priceChange}
         steps={steps}
         successMeta={successMeta}
         voteShare={voteShare}

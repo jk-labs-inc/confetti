@@ -2,7 +2,6 @@ import ClaimVoteHoverCard from "@components/ClaimVote/ClaimVoteHoverCard";
 import ClaimVoteSticker from "@components/ClaimVote/ClaimVoteSticker";
 import { CLAIM_VOTE_IDS } from "@components/ClaimVote/constants";
 import { withCreditLabel } from "@components/ClaimVote/copy";
-import usePriceCurveChartStore from "@components/PriceCurve/store";
 import ButtonV3, { ButtonSize, ButtonType } from "@components/UI/ButtonV3";
 import { CLAIM_FREE_LABEL } from "@components/XClaim/copy";
 import type { XClaimOpenOffer } from "lib/xClaim/types";
@@ -27,7 +26,6 @@ interface VoteButtonProps {
 
 const VoteButton: FC<VoteButtonProps> = ({ isDisabled, isInvalidBalance, isConnected, creditOffer, onClick }) => {
   const [isHovered, setIsHovered] = useState(false);
-  const showPriceUpdateWarning = usePriceCurveChartStore(state => state.showPriceUpdateWarning);
 
   const particles = useMemo(
     () =>
@@ -43,12 +41,6 @@ const VoteButton: FC<VoteButtonProps> = ({ isDisabled, isInvalidBalance, isConne
   const showConfetti = isConnected && !isInvalidBalance && !isDisabled;
 
   return (
-    <div className="flex flex-col gap-2">
-      {showPriceUpdateWarning && (
-        <p className="text-[12px] text-secondary-11 animate-pulse text-center">
-          wait for price update or tx may fail
-        </p>
-      )}
     <div
       className="group/vote relative [anchor-name:--claim-vote-button]"
       onMouseEnter={() => setIsHovered(true)}
@@ -92,7 +84,6 @@ const VoteButton: FC<VoteButtonProps> = ({ isDisabled, isInvalidBalance, isConne
           <ClaimVoteHoverCard offer={creditOffer} />
         </>
       )}
-    </div>
     </div>
   );
 };

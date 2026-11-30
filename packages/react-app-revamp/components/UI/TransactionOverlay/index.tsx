@@ -10,9 +10,8 @@ import { TransactionOverlayFlow, TransactionOverlayPlacement } from "./types";
 import { useOverlayLifecycle } from "./useOverlayLifecycle";
 
 const TransactionOverlay = () => {
-  const { isOpen, placement, flow, phase, errorMessage, steps, successMeta, voteShare } = useTransactionOverlayStore(
-    useShallow(state => state),
-  );
+  const { isOpen, placement, flow, phase, errorMessage, priceChange, steps, successMeta, voteShare } =
+    useTransactionOverlayStore(useShallow(state => state));
   const isVisible = isOpen && placement === TransactionOverlayPlacement.FULLSCREEN;
 
   useEffect(() => {
@@ -46,6 +45,7 @@ const TransactionOverlay = () => {
             flow={flow}
             phase={phase}
             errorMessage={errorMessage}
+            priceChange={priceChange}
             steps={steps}
             successMeta={successMeta}
             voteShare={voteShare}
