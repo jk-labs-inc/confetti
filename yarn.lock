@@ -6160,12 +6160,12 @@
     "@tanstack/store" "0.11.2"
     use-sync-external-store "^1.6.0"
 
-"@tanstack/react-virtual@3.14.29":
-  version "3.14.29"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-virtual/-/react-virtual-3.14.29.tgz#d182a3f0081efe384cf20f14b8ecb08433b6ad36"
-  integrity sha512-NxuAWagvxdpEYh/7+VWEIKDorOMRYD2SfkD7y3JAIm40Tl3yYPrL1dHpHOdSb2Z4qlCKRKWRDcy/6s/qDbqpWg==
+"@tanstack/react-virtual@3.14.31":
+  version "3.14.31"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-virtual/-/react-virtual-3.14.31.tgz#03a98ef152d3ace778282654417cee6fe65bb48c"
+  integrity sha512-PUCZlf1Lmg8wFrmosu/Nk82OMQTTjzjffqRN33cgzDuAno9wxGf9SaULhHE7VWePsmqaYmQ6V6dNnpX7QPx+Pg==
   dependencies:
-    "@tanstack/virtual-core" "3.19.14"
+    "@tanstack/virtual-core" "3.19.16"
 
 "@tanstack/react-virtual@^3.13.9":
   version "3.13.23"
@@ -6201,10 +6201,10 @@
   resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.13.23.tgz#72bcaad8bbf6bd86e0d02776dc7dc968d0aba07b"
   integrity sha512-zSz2Z2HNyLjCplANTDyl3BcdQJc2k1+yyFoKhNRmCr7V7dY8o8q5m8uFTI1/Pg1kL+Hgrz6u3Xo6eFUB7l66cg==
 
-"@tanstack/virtual-core@3.19.14":
-  version "3.19.14"
-  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.19.14.tgz#69b00c9f5a8614393c682028da3d4aa7df09de14"
-  integrity sha512-3z6q1IVEwPqkXJCOGkfpGKrGCFUDgQFHFlKCOxHJZ59+fuHOBfEgY6RDD+1RrqWRrhKnKTafby6r9QoH8AWaNA==
+"@tanstack/virtual-core@3.19.16":
+  version "3.19.16"
+  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.19.16.tgz#51f3e45201725cc85bff42c8d7a80a78e9c2a5ef"
+  integrity sha512-bdHBFIYGLvR/yb7slnoR+PdbgxBnLG2emsjxpOrXBbY9scz6hNyCYJqA2oXEF/xOYcy8iyxO413qMgBbwkBjmQ==
 
 "@tanstack/virtual-core@3.19.6":
   version "3.19.6"
