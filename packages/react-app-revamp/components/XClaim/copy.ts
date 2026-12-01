@@ -25,7 +25,7 @@ export const skipTwitterLabel = (amount: string) => `skip twitter, vote ${amount
 
 export const withVoteTotal = (label: string, total: string) => `${label}, vote ${total}`;
 
-export const CLAIM_PITCH = `we'll give you ${CLAIM_AMOUNT_LABEL} when you vote on your first entry. just verify your twitter, and all profit is yours to keep.`;
+export const CLAIM_PITCH = `we'll give you ${CLAIM_AMOUNT_LABEL} to vote on your first entry. just verify your twitter, and all profit is yours to keep.`;
 
 export const CLAIM_FINE_PRINT = "one claim per twitter account and wallet. we only read your public profile.";
 
