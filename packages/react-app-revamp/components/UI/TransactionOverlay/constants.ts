@@ -35,6 +35,11 @@ export const SUCCESS_DISMISS_MS = 2400;
 
 export const SUCCESS_MASCOT_IMAGE = "/landing/bubbles-money.png";
 
+export const PRICE_CHANGE_MASCOT_IMAGE = "/landing/bubbles-ballot.png";
+
+export const FULLSCREEN_SCROLL_PADDING_CLASS =
+  "px-6 pt-[calc(env(safe-area-inset-top)_+_2rem)] pb-[calc(env(safe-area-inset-bottom)_+_2rem)]";
+
 export const VOTE_FLOW_TRACKING_ID = "votes_are_deploying_toast";
 export const VOTE_SHARE_TRACKING_ID = "vote_share_on_x";
 

@@ -76,7 +76,6 @@ const ContestTab = () => {
           <div className="mt-3 md:mt-4">
             <PriceCurveWrapper
               height={250}
-              showPriceWarning
               noPadding
               showAxisLabels
               isExpanded={isPriceCurveExpanded}

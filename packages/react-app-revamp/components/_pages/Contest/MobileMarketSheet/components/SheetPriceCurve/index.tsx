@@ -11,7 +11,7 @@ const SheetPriceCurve: FC = () => {
   return (
     <div ref={parentRef} className="aspect-square w-full pt-1" style={{ maxHeight: SHEET_PRICE_CURVE_MAX_HEIGHT }}>
       {height > 0 ? (
-        <PriceCurveWrapper height={height} noPadding showAxisLabels showPriceWarning showVoterRibbon={false} />
+        <PriceCurveWrapper height={height} noPadding showAxisLabels showVoterRibbon={false} />
       ) : null}
     </div>
   );

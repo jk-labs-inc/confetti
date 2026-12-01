@@ -41,7 +41,6 @@ interface PriceCurveProps {
   isBelowThreshold: boolean;
   secondsUntilNextUpdate: number;
   votingTimeLeft: number;
-  showPriceWarning?: boolean;
   contestPhase: "before" | "during" | "after";
   startPriceValue: number;
   endPriceValue: number;

@@ -15,7 +15,6 @@ const RailPriceCurve: FC = () => {
           height={height}
           noPadding
           showAxisLabels
-          showPriceWarning
           showVoterRibbon={false}
           headerTone="bright"
           chartPadding={RAIL_PRICE_CURVE_PADDING}

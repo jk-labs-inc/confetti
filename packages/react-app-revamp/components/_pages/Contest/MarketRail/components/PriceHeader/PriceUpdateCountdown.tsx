@@ -1,11 +1,8 @@
 import { useNextPriceUpdate } from "@hooks/useNextPriceUpdate";
-import { usePriceUpdateWarning } from "@hooks/useNextPriceUpdate/usePriceUpdateWarning";
 import { FC } from "react";
 
 const PriceUpdateCountdown: FC = () => {
-  const nextPriceUpdate = useNextPriceUpdate();
-  usePriceUpdateWarning(nextPriceUpdate);
-  const { secondsUntilNextUpdate, percentage, phase, updateIntervalSeconds, isLoading } = nextPriceUpdate;
+  const { secondsUntilNextUpdate, percentage, phase, updateIntervalSeconds, isLoading } = useNextPriceUpdate();
 
   if (isLoading || phase === "after") return null;
   if (phase === "before" && updateIntervalSeconds <= 0) return null;

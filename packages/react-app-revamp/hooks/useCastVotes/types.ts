@@ -7,6 +7,11 @@ export interface CastVotesOptions {
   onSent: (hash: Hash) => void;
 }
 
+export interface VoteQuote {
+  votes: number;
+  pricePerVoteRaw: bigint;
+}
+
 export interface CastVotesResult {
   hash: Hash;
   amountOfVotes: number;

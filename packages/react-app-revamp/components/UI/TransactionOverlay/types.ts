@@ -38,6 +38,10 @@ export interface TransactionOverlayStep {
 
 export type TransactionOverlaySuccessMeta = Pick<SuccessToastConfig, "id" | "dataAttributes">;
 
+export interface TransactionOverlayPriceChange {
+  votes: number;
+}
+
 export interface TransactionOverlayVoteShare {
   entryTitle?: string;
   contestName?: string;
