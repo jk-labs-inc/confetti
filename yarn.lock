@@ -7252,6 +7252,15 @@
   resolved "https://registry.yarnpkg.com/@wagmi/connectors/-/connectors-8.2.4.tgz#396195cda96ffcf3dd54d8a982e6955ce5f1978c"
   integrity sha512-r1HmXE2v1utz1fc9njeLfSfKbaErVzSjxL/g6vhtHP9iq6fLIo2iOqUeoDr6iJ0tP3XvShzzpnmQvOAjhU56cg==
 
+"@wagmi/core@3.6.10":
+  version "3.6.10"
+  resolved "https://registry.yarnpkg.com/@wagmi/core/-/core-3.6.10.tgz#88d3a39d215dffa8bc006d1bdb218e5fa74c2f3f"
+  integrity sha512-rjgh9Wy8CFSi5oZP9L0XuWMZF3xnvu/wClw9aqtjLWJ/B8WlA1vaFMNuDic3HxxqiiTa9/dVSC+G3ATj69+C5g==
+  dependencies:
+    eventemitter3 "5.0.1"
+    mipd "0.0.7"
+    zustand "5.0.0"
+
 "@wagmi/core@3.6.9":
   version "3.6.9"
   resolved "https://registry.yarnpkg.com/@wagmi/core/-/core-3.6.9.tgz#49035c7680ed9080098ebcf21fa49f9322ba6b14"
