@@ -110,7 +110,6 @@ export const VOTE_SHARE_COPY = {
 export const PRICE_CHANGE_COPY = {
   title: "let's try that again",
   sub: "the price went up a moment before your vote landed, so it didn't go through. you weren't charged for any votes.",
-  priceLabel: "price per vote",
   retry: "try again",
   cancel: "cancel",
 };

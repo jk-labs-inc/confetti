@@ -385,14 +385,7 @@ export function useCastVotes({ charge, votesClose, inlineOverlay }: UseCastVotes
 
         if (requote && txOverlay.isShowing(TransactionOverlayFlow.VOTE)) {
           hasPendingPriceRetryRef.current = true;
-          const isRetrying = await txOverlay.offerPriceRetry({
-            voteCurrency,
-            spend,
-            previousVotes: quote.votes,
-            votes: requote.votes,
-            previousPricePerVote: formatEther(quote.pricePerVoteRaw),
-            pricePerVote: formatEther(requote.pricePerVoteRaw),
-          });
+          const isRetrying = await txOverlay.offerPriceRetry({ votes: requote.votes });
           hasPendingPriceRetryRef.current = false;
 
           if (isRetrying) {
