@@ -5919,17 +5919,17 @@
     "@statsig/client-core" "3.25.4"
     "@statsig/js-client" "3.25.4"
 
-"@supabase/auth-js@2.119.2":
-  version "2.119.2"
-  resolved "https://registry.yarnpkg.com/@supabase/auth-js/-/auth-js-2.119.2.tgz#4c0467100baae7ad7ca1d79281387900cd0f2ca9"
-  integrity sha512-zWi7pGT6XIMWG0Ja5Unvsv9ixwgLTq/pnWNzGVwVXlr/onraf3v4VwepCFSlxGrvNyKRmhn7O6e4CHF1TJg73Q==
+"@supabase/auth-js@2.120.0":
+  version "2.120.0"
+  resolved "https://registry.yarnpkg.com/@supabase/auth-js/-/auth-js-2.120.0.tgz#406e8e97100a1992844cf21aee029b7c1730cd91"
+  integrity sha512-gORJ9uYl2pmREaLi54wGWeFisPibvbYPEzMrzH1DKbdGBDiDRJ1Us0nVGkwCBQ9xt24ETD5TO+3tjKHaVNd2Gg==
   dependencies:
     tslib "2.8.1"
 
-"@supabase/functions-js@2.119.2":
-  version "2.119.2"
-  resolved "https://registry.yarnpkg.com/@supabase/functions-js/-/functions-js-2.119.2.tgz#e6837e7f1ee5bbdbdd21481ec7bb3f796a97dc96"
-  integrity sha512-0pmNQRKahGbezgUV2m02l7j4t0Wdl7KMNNMWGCMe76beA7e1IfTPihtNssqWWw1IjqMDi0axoqLiDPzcdbPuGw==
+"@supabase/functions-js@2.120.0":
+  version "2.120.0"
+  resolved "https://registry.yarnpkg.com/@supabase/functions-js/-/functions-js-2.120.0.tgz#bfe97b24962016fcb30c1e1a40ceb535aca22140"
+  integrity sha512-67++k8ZFik1Yg4101cuCJ0hrYKyFMZTjUaqrq+l2fFk1EEfeyiBkiTBeGjSEvJKp+3PtNsFT6YuXFIElHSRp+w==
   dependencies:
     tslib "2.8.1"
 
@@ -5938,39 +5938,39 @@
   resolved "https://registry.yarnpkg.com/@supabase/phoenix/-/phoenix-0.4.5.tgz#28f6a0dc020f53f171899b9c6021eecfe2a112d1"
   integrity sha512-aAn9H9ovVyeApKy11OWOrrOGq8DV68yWeH4ud2lN9fzn4aO8Zb5GLL9m1pUg9nLqIcT+ZDfAcsZe0E/nqdv2lw==
 
-"@supabase/postgrest-js@2.119.2":
-  version "2.119.2"
-  resolved "https://registry.yarnpkg.com/@supabase/postgrest-js/-/postgrest-js-2.119.2.tgz#3b9381f869186bab3ec34dc3e129e4d1e855b0b9"
-  integrity sha512-Q5RIy5wD79jArQSID06JXqS9F+bKLcTr81Yz7hwk2qkMX4fWMru4HLvG3UvoY0FlQzjcjXqVba7+6GeaItq6UQ==
+"@supabase/postgrest-js@2.120.0":
+  version "2.120.0"
+  resolved "https://registry.yarnpkg.com/@supabase/postgrest-js/-/postgrest-js-2.120.0.tgz#2c44d0276cf22d9497b851a2bc97c386053891ce"
+  integrity sha512-ApkAXcTuDEFqbOqHt0hjxvK/+bp7uUJ11xoDJeeoVpMmGy//O9+ubeFQIboo0aV8q32QU6IhChNB8g2WGVrMBw==
   dependencies:
     tslib "2.8.1"
 
-"@supabase/realtime-js@2.119.2":
-  version "2.119.2"
-  resolved "https://registry.yarnpkg.com/@supabase/realtime-js/-/realtime-js-2.119.2.tgz#d6f19f35730482b34c142e39798da566a9a19aaf"
-  integrity sha512-1xHRbZ8RgKq8Qn50uNJMnBdkuzK35GQTo1hx2+bC3QvCxbzXnFkbmq2ZyT9xSjOCuLBfD5ve3ZKxJcbWefL3ow==
+"@supabase/realtime-js@2.120.0":
+  version "2.120.0"
+  resolved "https://registry.yarnpkg.com/@supabase/realtime-js/-/realtime-js-2.120.0.tgz#77f8fdcadbabb59e03838c186058c508448343c6"
+  integrity sha512-7cR0pLGlc4hVNROTNeF0WidA+s/UgHKDqADY0fYdCif2rhQxkPmLYIwFnStkI+l9F4tbK+8LX0lsI671a/97Mw==
   dependencies:
     "@supabase/phoenix" "0.4.5"
     tslib "2.8.1"
 
-"@supabase/storage-js@2.119.2":
-  version "2.119.2"
-  resolved "https://registry.yarnpkg.com/@supabase/storage-js/-/storage-js-2.119.2.tgz#a501bb5eddbf6a3e2d7233cf52680054b6b3670d"
-  integrity sha512-dbzPuYKYc3/HGz+cRXAK45zR5FWMEH6lr2Is13ZOExhOBCM3F0iO96Z9VuhlLA64vPLeSQP24O/jesWg1QY6fw==
+"@supabase/storage-js@2.120.0":
+  version "2.120.0"
+  resolved "https://registry.yarnpkg.com/@supabase/storage-js/-/storage-js-2.120.0.tgz#48d659d12f61b39d54b1ff19b773fad02876b624"
+  integrity sha512-NzjmKCVs8WLrvxCoNM1ubIdxT1rOv3X9CtBp3u6/FhhFxJfbGEd56Z92LyfurBcGRv5avVgrnO4O8hS1tL7UNw==
   dependencies:
     iceberg-js "^0.8.1"
     tslib "2.8.1"
 
-"@supabase/supabase-js@2.119.2":
-  version "2.119.2"
-  resolved "https://registry.yarnpkg.com/@supabase/supabase-js/-/supabase-js-2.119.2.tgz#c67eb4c1053a3327936ef6c0ce8d2b85984f2e95"
-  integrity sha512-4HvF4G2DwdqjmwPBpz9RHnXWfdK0wSkw4yBhxe64CdeF8gdxsTF9WZuHFuNWtQnHllq71ZDyAghr4Q8nC0m/NA==
+"@supabase/supabase-js@2.120.0":
+  version "2.120.0"
+  resolved "https://registry.yarnpkg.com/@supabase/supabase-js/-/supabase-js-2.120.0.tgz#06204d7d622cdd825e257e0345f4eadbdd7d67c4"
+  integrity sha512-OYTEJXaNElU3rx1lyIIsaA2kiGGN0yKDCWRhoYfL528hHyHAjiHaQw8Hulte+xRTaUkYLOCs2USyaGiL9xgRlA==
   dependencies:
-    "@supabase/auth-js" "2.119.2"
-    "@supabase/functions-js" "2.119.2"
-    "@supabase/postgrest-js" "2.119.2"
-    "@supabase/realtime-js" "2.119.2"
-    "@supabase/storage-js" "2.119.2"
+    "@supabase/auth-js" "2.120.0"
+    "@supabase/functions-js" "2.120.0"
+    "@supabase/postgrest-js" "2.120.0"
+    "@supabase/realtime-js" "2.120.0"
+    "@supabase/storage-js" "2.120.0"
 
 "@surma/rollup-plugin-off-main-thread@^2.2.3":
   version "2.2.3"
