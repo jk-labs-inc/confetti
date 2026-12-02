@@ -7248,24 +7248,15 @@
     d3-time-format "4.1.0"
     internmap "2.0.3"
 
-"@wagmi/connectors@8.2.4":
-  version "8.2.4"
-  resolved "https://registry.yarnpkg.com/@wagmi/connectors/-/connectors-8.2.4.tgz#396195cda96ffcf3dd54d8a982e6955ce5f1978c"
-  integrity sha512-r1HmXE2v1utz1fc9njeLfSfKbaErVzSjxL/g6vhtHP9iq6fLIo2iOqUeoDr6iJ0tP3XvShzzpnmQvOAjhU56cg==
+"@wagmi/connectors@8.2.5":
+  version "8.2.5"
+  resolved "https://registry.yarnpkg.com/@wagmi/connectors/-/connectors-8.2.5.tgz#6941e1b2a08eb0f11560e640e52781205996ccbc"
+  integrity sha512-r/Q0tGL3b6cCxMic1JHOUXOPV623ClWrndmTjOGQOCOW+SGvVU5EJAB9v9xpsZRtYTdldl++4WEtHytiL2KWXA==
 
 "@wagmi/core@3.6.10":
   version "3.6.10"
   resolved "https://registry.yarnpkg.com/@wagmi/core/-/core-3.6.10.tgz#88d3a39d215dffa8bc006d1bdb218e5fa74c2f3f"
   integrity sha512-rjgh9Wy8CFSi5oZP9L0XuWMZF3xnvu/wClw9aqtjLWJ/B8WlA1vaFMNuDic3HxxqiiTa9/dVSC+G3ATj69+C5g==
-  dependencies:
-    eventemitter3 "5.0.1"
-    mipd "0.0.7"
-    zustand "5.0.0"
-
-"@wagmi/core@3.6.9":
-  version "3.6.9"
-  resolved "https://registry.yarnpkg.com/@wagmi/core/-/core-3.6.9.tgz#49035c7680ed9080098ebcf21fa49f9322ba6b14"
-  integrity sha512-n9gUa8YKUJK/+ckQ3+Rm/MrZ5u7QAvKeBTfUv8NwMnS20LV9t1vprt/TzU99sTxXmHiuJoMwr6Q32IG601LKyw==
   dependencies:
     eventemitter3 "5.0.1"
     mipd "0.0.7"
@@ -14741,13 +14732,13 @@ w3c-keyname@^2.2.0:
   resolved "https://registry.yarnpkg.com/w3c-keyname/-/w3c-keyname-2.2.8.tgz#7b17c8c6883d4e8b86ac8aba79d39e880f8869c5"
   integrity sha512-dpojBhNsCNN7T82Tm7k26A6G9ML3NkhDsnw9n/eoxSRlVBB4CEtIQ/KTCLI2Fwf3ataSXRhYFkQi3SlnFwPvPQ==
 
-wagmi@3.7.11:
-  version "3.7.11"
-  resolved "https://registry.yarnpkg.com/wagmi/-/wagmi-3.7.11.tgz#7fa15cb62b1b3c5d9c1a92e1d609efcab1bed1c0"
-  integrity sha512-2qyRwCXbNrDjy+Amx+HuiufaJAHM49ZiOYFNrNOiRRSS7ODyIKaWMBdllS252hklFm9lUsn/EJfzkcSNrya5fQ==
+wagmi@3.7.12:
+  version "3.7.12"
+  resolved "https://registry.yarnpkg.com/wagmi/-/wagmi-3.7.12.tgz#4b061028253f7b0a795c43ea67ee07051ae22b56"
+  integrity sha512-/YPFXsuFuw60ZzLEVCwsNfcU1FMVsl4SwG3NDk9qtuEMrY4jNI0YwjXzY8Du3ieQO/2k15qBc+10KGpoJ8FQDw==
   dependencies:
-    "@wagmi/connectors" "8.2.4"
-    "@wagmi/core" "3.6.9"
+    "@wagmi/connectors" "8.2.5"
+    "@wagmi/core" "3.6.10"
     use-sync-external-store "1.4.0"
 
 watchpack@2.4.0:
