@@ -3,6 +3,7 @@ import {
   TransactionOverlayFlow,
   TransactionOverlayPhase,
   TransactionOverlayPlacement,
+  TransactionOverlayPriceChange,
   TransactionOverlayStep,
   TransactionOverlaySuccessMeta,
   TransactionOverlayTextSize,
@@ -11,6 +12,7 @@ import {
 import AmbientParticles from "../AmbientParticles";
 import ErrorView from "../ErrorView";
 import PendingView from "../PendingView";
+import PriceChangeView from "../PriceChangeView";
 import SuccessView from "../SuccessView";
 import VoteShareView from "../VoteShareView";
 
@@ -18,6 +20,7 @@ interface OverlaySceneProps {
   flow: TransactionOverlayFlow;
   phase: TransactionOverlayPhase;
   errorMessage: string;
+  priceChange: TransactionOverlayPriceChange | null;
   steps: TransactionOverlayStep[];
   successMeta: TransactionOverlaySuccessMeta | null;
   voteShare: TransactionOverlayVoteShare | null;
@@ -30,6 +33,7 @@ const OverlayScene: FC<OverlaySceneProps> = ({
   flow,
   phase,
   errorMessage,
+  priceChange,
   steps,
   successMeta,
   voteShare,
@@ -44,7 +48,9 @@ const OverlayScene: FC<OverlaySceneProps> = ({
     />
     {phase !== TransactionOverlayPhase.ERROR && <AmbientParticles />}
     <div className={`relative flex flex-1 flex-col items-center justify-center ${contentClassName}`}>
-      {phase === TransactionOverlayPhase.ERROR ? (
+      {phase === TransactionOverlayPhase.ERROR && priceChange ? (
+        <PriceChangeView priceChange={priceChange} placement={placement} textSize={textSize} />
+      ) : phase === TransactionOverlayPhase.ERROR ? (
         <ErrorView errorMessage={errorMessage} textSize={textSize} />
       ) : phase === TransactionOverlayPhase.SUCCESS && flow === TransactionOverlayFlow.VOTE ? (
         <VoteShareView meta={successMeta} share={voteShare} placement={placement} textSize={textSize} />

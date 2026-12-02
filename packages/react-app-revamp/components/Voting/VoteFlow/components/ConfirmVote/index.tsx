@@ -1,4 +1,3 @@
-import usePriceCurveChartStore from "@components/PriceCurve/store";
 import ButtonV3, { ButtonSize, ButtonType } from "@components/UI/ButtonV3";
 import EntryPreviewHeader, { EntryPreviewHeaderProps } from "@components/Voting/components/EntryPreviewHeader";
 import { useVotingStore } from "@components/Voting/store";
@@ -28,7 +27,6 @@ const ConfirmVote: FC<ConfirmVoteProps> = ({
   onGoBack,
 }) => {
   const spendAmount = useVotingStore(state => state.inputValue);
-  const showPriceUpdateWarning = usePriceCurveChartStore(state => state.showPriceUpdateWarning);
   const totalVotes = useVotesFromInput({ inputValue: spendAmount, costToVote });
   const { displayValue: pricePerVoteDisplay, displaySymbol: pricePerVoteSymbol } = useVoteCurrencyDisplayPrice(
     costToVote,
@@ -47,11 +45,6 @@ const ConfirmVote: FC<ConfirmVoteProps> = ({
         {entryPreview && <EntryPreviewHeader {...entryPreview} />}
         <AmountSummary spendAmount={spendAmount} voteCurrency={voteCurrency} costToVote={costToVote} />
         <div className="flex flex-col gap-2">
-          {showPriceUpdateWarning && (
-            <p className="text-[12px] text-secondary-11 animate-pulse text-center">
-              wait for price update or tx may fail
-            </p>
-          )}
           <ButtonV3
             type={ButtonType.DEFAULT}
             isDisabled={isConfirmDisabled}

@@ -1,6 +1,5 @@
 import { useNativePriceFormatter } from "@hooks/useNativePriceFormatter";
 import { useNextPriceUpdate } from "@hooks/useNextPriceUpdate";
-import { usePriceUpdateWarning } from "@hooks/useNextPriceUpdate/usePriceUpdateWarning";
 import usePriceCurveData from "@hooks/usePriceCurveData";
 import { useResolvedVoteEvents } from "@hooks/useResolvedVoteEvents";
 import { useParentSize } from "@visx/responsive";
@@ -13,7 +12,6 @@ const DEFAULT_CHART_HEIGHT = 300;
 
 interface PriceCurveWrapperProps {
   height?: number;
-  showPriceWarning?: boolean;
   noPadding?: boolean;
   showAxisLabels?: boolean;
   isExpanded?: boolean;
@@ -25,7 +23,6 @@ interface PriceCurveWrapperProps {
 
 const PriceCurveWrapper = ({
   height = DEFAULT_CHART_HEIGHT,
-  showPriceWarning = false,
   noPadding = false,
   showAxisLabels = false,
   isExpanded,
@@ -39,7 +36,6 @@ const PriceCurveWrapper = ({
     usePriceCurveData();
   const { voteEvents, rankById, entryTitlesById } = useResolvedVoteEvents();
   const nextPriceUpdate = useNextPriceUpdate();
-  usePriceUpdateWarning(nextPriceUpdate, showPriceWarning);
   const formatPrice = useNativePriceFormatter();
 
   const endPrice = chartData.length > 0 ? chartData[chartData.length - 1].pv : 0;
@@ -74,7 +70,6 @@ const PriceCurveWrapper = ({
         isBelowThreshold={nextPriceUpdate.percentage?.isBelowThreshold ?? true}
         secondsUntilNextUpdate={nextPriceUpdate.secondsUntilNextUpdate}
         votingTimeLeft={nextPriceUpdate.votingTimeLeft}
-        showPriceWarning={showPriceWarning}
         contestPhase={nextPriceUpdate.phase}
         startPriceValue={startPriceValue}
         endPriceValue={endPrice}

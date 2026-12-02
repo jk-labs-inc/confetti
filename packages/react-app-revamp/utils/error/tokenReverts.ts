@@ -17,7 +17,7 @@ const describeLink = (link: any): string[] => {
   ].filter((text): text is string => typeof text === "string");
 };
 
-const revertMentions = (error: unknown, markers: string[]): boolean => {
+export const revertMentions = (error: unknown, markers: string[]): boolean => {
   let link: any = error;
 
   for (let depth = 0; link && typeof link === "object" && depth < CAUSE_CHAIN_DEPTH_LIMIT; depth++) {

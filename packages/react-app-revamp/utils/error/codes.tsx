@@ -68,7 +68,7 @@ export const errorDefinitions: Record<ErrorCodes, ErrorDefinition> = {
   },
   [ErrorCodes.PRICE_CHANGED]: {
     code: ErrorCodes.PRICE_CHANGED,
-    message: "Ahh, looks like the price has gone up.",
+    message: "the price of votes just went up before you could buy votes.",
   },
   [ErrorCodes.UNAUTHORIZED_RPC]: {
     code: ErrorCodes.UNAUTHORIZED_RPC,

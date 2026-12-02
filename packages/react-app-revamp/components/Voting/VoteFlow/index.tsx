@@ -63,8 +63,8 @@ const VoteFlow: FC<VoteFlowProps> = ({
 
   const onVote = async (amount: number) => {
     try {
-      await castVotes(amount);
-      if (pickedProposal) onVoteSuccess?.({ proposalId: pickedProposal, amountOfVotes: amount });
+      const { amountOfVotes } = await castVotes(amount);
+      if (pickedProposal) onVoteSuccess?.({ proposalId: pickedProposal, amountOfVotes });
     } catch {
     } finally {
       runAfterOverlayDismissed(onClose);

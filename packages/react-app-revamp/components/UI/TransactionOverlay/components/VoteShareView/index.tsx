@@ -2,7 +2,7 @@ import GradientText from "@components/UI/GradientText";
 import { generateTwitterShareUrlForVotedEntry } from "@helpers/share";
 import { motion } from "motion/react";
 import { FC } from "react";
-import { OVERLAY_TYPE_SCALE } from "../../constants";
+import { FULLSCREEN_SCROLL_PADDING_CLASS, OVERLAY_TYPE_SCALE } from "../../constants";
 import { VOTE_SHARE_COPY } from "../../copy";
 import {
   TransactionOverlayPlacement,
@@ -13,9 +13,6 @@ import {
 import OverlayCloseButton from "../OverlayCloseButton";
 import ShareOnXButton from "../ShareOnXButton";
 import SuccessBurst from "../SuccessBurst";
-
-const FULLSCREEN_SCROLL_PADDING_CLASS =
-  "px-6 pt-[calc(env(safe-area-inset-top)_+_2rem)] pb-[calc(env(safe-area-inset-bottom)_+_2rem)]";
 
 interface VoteShareViewProps {
   meta: TransactionOverlaySuccessMeta | null;
