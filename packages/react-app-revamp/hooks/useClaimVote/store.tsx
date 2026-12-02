@@ -1,3 +1,4 @@
+import { hideFundsClaimedMarker, showFundsClaimedMarker } from "lib/analytics/fundsClaimedMarker";
 import { voteIntentStore } from "lib/claimVote/storage";
 import { IDLE_RUN, transition } from "lib/claimVote/transition";
 import type { ClaimVoteEvent, ClaimVoteRun, IntentCommand } from "lib/claimVote/types";
@@ -47,6 +48,8 @@ const createClaimVoteStore = (): ClaimVoteStore =>
       const next = transition(state.run, event, Date.now());
       if (!next) return;
       applyIntentCommand(next.intent);
+      if (next.run.phase === "funding") showFundsClaimedMarker(next.run.payout);
+      else hideFundsClaimedMarker();
       set({
         run: next.run,
         step: next.run === state.run ? state.step : state.step + 1,
