@@ -83,7 +83,7 @@
     "postcss": "8.5.34",
     "postcss-100vh-fix": "2.0.0",
     "react": "19.3.1",
-    "react-aria": "3.53.1",
+    "react-aria": "3.54.0",
     "react-device-detect": "2.2.3",
     "react-dom": "19.3.1",
     "react-error-boundary": "6.1.6",
