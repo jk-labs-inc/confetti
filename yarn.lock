@@ -2886,10 +2886,10 @@
   resolved "https://registry.yarnpkg.com/@funkit/chains/-/chains-3.0.0.tgz#c7e82f0c937e95c903cb95a75874dfa770120d57"
   integrity sha512-YZJHfP5Py0CN5uuajMlY17yzJVRtp7zCShgJ1CakcwP7TR6XlkZXmfhf8NnPc+fBUJhBiVxYI30SGw/DN4/uoA==
 
-"@funkit/connect-core@18.0.0":
-  version "18.0.0"
-  resolved "https://registry.yarnpkg.com/@funkit/connect-core/-/connect-core-18.0.0.tgz#b998e5964fa3aa228c490eac3c4530573f60dff9"
-  integrity sha512-tnNRknXtvjTPw4ln5WnaN7phtRcFiUmSMLHjP7zXic4FxP+iRzM6UqTN3JPR0Bl8ECEN4ezrneXhjCHoxBuIgQ==
+"@funkit/connect-core@18.1.0":
+  version "18.1.0"
+  resolved "https://registry.yarnpkg.com/@funkit/connect-core/-/connect-core-18.1.0.tgz#e353ee8e3c84f2173d46a745ef68f5eaa7dda6c1"
+  integrity sha512-/qUjv5udc3wM9iG25hm205RZ8h1w2gVLVMhSfiNPB3iVBFXnubB2RINqM7Geg9w0uMZXWK+8eVZh1M0kaqbEsQ==
   dependencies:
     "@fun-xyz/fiat-contract" "0.71.0"
     "@funkit/api-base" "11.1.0"
@@ -2902,17 +2902,17 @@
     libphonenumber-js "1.13.6"
     uuid "^11.1.1"
 
-"@funkit/connect@13.3.4":
-  version "13.3.4"
-  resolved "https://registry.yarnpkg.com/@funkit/connect/-/connect-13.3.4.tgz#ff370763a887eba71b1c3d4ac9f456525822a46e"
-  integrity sha512-k/u1J+dl1tDg66gFO+LxKacdrM4MFp3Bgx8cFBs3yGXQUhTxpmVJJjFPLQi9jnZ243/rT6OipkunetXW+PWMFA==
+"@funkit/connect@13.3.5":
+  version "13.3.5"
+  resolved "https://registry.yarnpkg.com/@funkit/connect/-/connect-13.3.5.tgz#5a3346f2e3f071dddc154e9d80a833e3c02508b1"
+  integrity sha512-2nVsRh8NRUEP/3MXPEznQmJRzCMF+AFe4aRcNSrRoZUNTfk1FoHI+B5t34BWtOWea4JyM1HmQcKzpIkM7CnKNw==
   dependencies:
     "@aave-dao/aave-address-book" "^4.49.9"
     "@aave/client" "^0.9.3"
     "@datadog/browser-logs" "5.22.0"
     "@funkit/api-base" "11.1.0"
     "@funkit/chains" "3.0.0"
-    "@funkit/connect-core" "18.0.0"
+    "@funkit/connect-core" "18.1.0"
     "@funkit/fun-relay" "4.3.0"
     "@funkit/utils" "5.1.3"
     "@moonpay/platform-sdk-web" "1.31.1"
@@ -2921,6 +2921,7 @@
     "@radix-ui/react-tooltip" "^1.2.0"
     "@solana/addresses" "^2.1.0"
     "@statsig/react-bindings" "3.25.4"
+    "@sumsub/websdk" "2.9.1"
     "@vanilla-extract/css" "1.15.3"
     "@vanilla-extract/dynamic" "2.1.0"
     "@vanilla-extract/sprinkles" "1.6.1"
@@ -5829,6 +5830,11 @@
   dependencies:
     "@statsig/client-core" "3.25.4"
     "@statsig/js-client" "3.25.4"
+
+"@sumsub/websdk@2.9.1":
+  version "2.9.1"
+  resolved "https://registry.yarnpkg.com/@sumsub/websdk/-/websdk-2.9.1.tgz#51be942ac821e2bfb8fe9ada5b3fd4ccd6da4a97"
+  integrity sha512-Qv1O7czcaw5B7c9/xQrQJ94uJO+VgNwxHMpKrlNns6f0JcBVGjP4oWC23gvqSFa1Hy1LvvXRZeha9OffTzQ9UQ==
 
 "@supabase/auth-js@2.120.0":
   version "2.120.0"
