@@ -2986,6 +2986,35 @@
     uuid "^11.1.1"
     xstate "^5.24.0"
 
+"@getpara/core-sdk@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/core-sdk/-/core-sdk-3.31.0.tgz#57ddd54835831faa87d1a1608921f2a9e1277a19"
+  integrity sha512-sP81iE0C5OXK/7tRGZ/8hAp1N85xE7X+FvMxgBcNNXg6eRKQkK2N2YbFkjQGa8DgN4Wmj1cUtpj7b0pm78oyMw==
+  dependencies:
+    "@celo/utils" "^8.0.2"
+    "@getpara/shared" "^1.47.0"
+    "@getpara/user-management-client" "3.31.0"
+    "@noble/curves" "^1.9.7"
+    "@noble/hashes" "^1.5.0"
+    "@opentelemetry/api" "^1.9.1"
+    "@opentelemetry/context-zone" "^2.9.0"
+    "@opentelemetry/core" "^2.9.0"
+    "@opentelemetry/exporter-trace-otlp-http" "^0.220.0"
+    "@opentelemetry/instrumentation" "^0.220.0"
+    "@opentelemetry/instrumentation-xml-http-request" "^0.220.0"
+    "@opentelemetry/otlp-transformer" "^0.220.0"
+    "@opentelemetry/resources" "^2.9.0"
+    "@opentelemetry/sdk-trace-base" "^2.9.0"
+    "@opentelemetry/semantic-conventions" "^1.40.0"
+    "@scure/base" "^1.2.6"
+    "@types/node-forge" "^1.3.11"
+    axios "^1.8.4"
+    buffer "6.0.3"
+    libphonenumber-js "^1.11.7"
+    node-forge "^1.4.0"
+    uuid "^11.1.1"
+    xstate "^5.24.0"
+
 "@getpara/evm-wallet-connectors@3.30.0":
   version "3.30.0"
   resolved "https://registry.yarnpkg.com/@getpara/evm-wallet-connectors/-/evm-wallet-connectors-3.30.0.tgz#d8fc56c0b437cc8b906e9a2bc40292e79035c441"
@@ -3009,10 +3038,18 @@
     "@getpara/user-management-client" "3.30.0"
     "@getpara/web-sdk" "3.30.0"
 
-"@getpara/react-component-library@3.30.0":
-  version "3.30.0"
-  resolved "https://registry.yarnpkg.com/@getpara/react-component-library/-/react-component-library-3.30.0.tgz#bbfe6862f353b96782465d2596ae9d530fa09ef8"
-  integrity sha512-XYWge+LeZq1uueAGUuRaYG2sMg2pLizA6Jxeayw2szcRf+XWYq1MociBGpTGGB5nIDMKMM/iG0zQ688bO99TEQ==
+"@getpara/react-common@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/react-common/-/react-common-3.31.0.tgz#8308c197414d9df4f033d9bac2a93b5e46572de1"
+  integrity sha512-QDLfMfngHWBE6dVcsXeU6gwKmw4Vf4et7011SOE9jH/uzOu+OisNWNd6ZHLKzLn1NIZmzhbaewZUekcKnkgizQ==
+  dependencies:
+    "@getpara/user-management-client" "3.31.0"
+    "@getpara/web-sdk" "3.31.0"
+
+"@getpara/react-component-library@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/react-component-library/-/react-component-library-3.31.0.tgz#50cd0ceada5408cd09a7cb3557a23c7697e6cf83"
+  integrity sha512-wcgxNehh6r+kCWeIT0/oAQGS3evSdH5+gjx+vK+U8s1TPASXQ4m+nV9jkimzcRU1b2MnDMMyXsXZWRHa3KStEw==
   dependencies:
     "@radix-ui/react-avatar" "^1.1.2"
     "@radix-ui/react-checkbox" "^1.3.3"
@@ -3048,26 +3085,26 @@
     tailwindcss-animate "^1.0.7"
     vaul "1.1.2"
 
-"@getpara/react-core@3.30.0":
-  version "3.30.0"
-  resolved "https://registry.yarnpkg.com/@getpara/react-core/-/react-core-3.30.0.tgz#7ded19d0ec4dd6f89deea99731806f6d72041858"
-  integrity sha512-7OiamYr9cGcZQU41nqEK0xmM4AleNC5X8vyAkbZFNaWd2txAASqGU0DcFAbNrKopXIv7Mdn4Uu9IgD8H7jsizA==
+"@getpara/react-core@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/react-core/-/react-core-3.31.0.tgz#293e137396eab208ad8661b31dab4837c1866b04"
+  integrity sha512-T5+mD0JGPK7gnNSJlp9Yk43aRex4DNV1Vkv9WmInvrZ8Ksj3Gi93i6y4x8yBLFFM8rYBOgEun82Cq0f95b8yjA==
   dependencies:
-    "@getpara/core-sdk" "3.30.0"
+    "@getpara/core-sdk" "3.31.0"
     zustand "^5.0.0"
 
-"@getpara/react-sdk-lite@3.30.0":
-  version "3.30.0"
-  resolved "https://registry.yarnpkg.com/@getpara/react-sdk-lite/-/react-sdk-lite-3.30.0.tgz#0e73d683f13c5083960f0fc5e89d58d8faf1c500"
-  integrity sha512-WVlreNSXzDmkkiuMZ6pOBdMUdBU31nyco7H3ebrFCoRzaaPtjK09bssLRUMDIWbvlMPNOxqQSDeX+B+AtAqw9g==
+"@getpara/react-sdk-lite@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/react-sdk-lite/-/react-sdk-lite-3.31.0.tgz#b4a6ed9fd46de6dc2f840aafc0ece895beab8e62"
+  integrity sha512-w9QUvRXIe+VV/1VKwR7j3N8tIq4eL2V8T9MZh2NNeseIB4SwDpvXGWeEJLOvRXLDHs0oHMfRUyGlXsvnL+B+ig==
   dependencies:
-    "@getpara/core-sdk" "3.30.0"
-    "@getpara/react-common" "3.30.0"
-    "@getpara/react-component-library" "3.30.0"
-    "@getpara/react-core" "3.30.0"
-    "@getpara/shared" "^1.46.0"
-    "@getpara/user-management-client" "3.30.0"
-    "@getpara/web-sdk" "3.30.0"
+    "@getpara/core-sdk" "3.31.0"
+    "@getpara/react-common" "3.31.0"
+    "@getpara/react-component-library" "3.31.0"
+    "@getpara/react-core" "3.31.0"
+    "@getpara/shared" "^1.47.0"
+    "@getpara/user-management-client" "3.31.0"
+    "@getpara/web-sdk" "3.31.0"
     "@opentelemetry/api" "^1.9.1"
     date-fns "^3.6.0"
     detect-browser "^5.3.0"
@@ -3079,7 +3116,7 @@
     web-vitals "^5.2.0"
     zustand "^4.5.2"
 
-"@getpara/shared@^1.46.0":
+"@getpara/shared@^1.46.0", "@getpara/shared@^1.47.0":
   version "1.47.0"
   resolved "https://registry.yarnpkg.com/@getpara/shared/-/shared-1.47.0.tgz#32acf29cf9d878c9bed27b5d1add076275860aef"
   integrity sha512-O3O2cPxfzdaSGP2vPjFTceyrbdSNJhlG8ekHe6sOU5Cv2ADeo5J5XIyO21d/mLlMiqkHZtNL1WhxTemyWsz42w==
@@ -3092,6 +3129,17 @@
   integrity sha512-Y5u83j+IsrWOg6StMpSKFYEZgc68eHQD8WdRoZHauay70FkLn+gphd9TY+jUcXNhTmz5T4yoSKJXhWsb+o8bPg==
   dependencies:
     "@getpara/shared" "^1.46.0"
+    "@opentelemetry/api" "^1.9.1"
+    axios "^1.8.4"
+    axios-retry "^4.5.0"
+    libphonenumber-js "^1.11.7"
+
+"@getpara/user-management-client@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/user-management-client/-/user-management-client-3.31.0.tgz#2733681dd39e6fcd93a69387c3c4d6db8ba77070"
+  integrity sha512-WuKcbWCbh/G7fmBvsY+gP3XvFshABNP4md9Fh1kn6i0AYfFt3mhoxZpDzofi997BE4YDOxnHKLSOvsG6zIy69A==
+  dependencies:
+    "@getpara/shared" "^1.47.0"
     "@opentelemetry/api" "^1.9.1"
     axios "^1.8.4"
     axios-retry "^4.5.0"
@@ -3120,6 +3168,21 @@
   dependencies:
     "@getpara/core-sdk" "3.30.0"
     "@getpara/user-management-client" "3.30.0"
+    "@opentelemetry/api" "^1.9.1"
+    "@scure/base" "^1.2.6"
+    buffer "6.0.3"
+    cbor-web "^9.0.2"
+    node-forge "^1.4.0"
+    ua-parser-js "^2.0.2"
+    uuid "^11.1.1"
+
+"@getpara/web-sdk@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/web-sdk/-/web-sdk-3.31.0.tgz#6c98d8e618f4eef7934e3c80383a2c825e26ed63"
+  integrity sha512-XkVK6wMSAHfhPqiqetYhpaBe728gnHoBLtAFkw5uXjQtXlylW+ZiQKJEwT3Nq4oxp2CsfutmyINJaga1t5CfEg==
+  dependencies:
+    "@getpara/core-sdk" "3.31.0"
+    "@getpara/user-management-client" "3.31.0"
     "@opentelemetry/api" "^1.9.1"
     "@scure/base" "^1.2.6"
     buffer "6.0.3"
