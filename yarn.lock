@@ -2986,15 +2986,44 @@
     uuid "^11.1.1"
     xstate "^5.24.0"
 
-"@getpara/evm-wallet-connectors@3.30.0":
-  version "3.30.0"
-  resolved "https://registry.yarnpkg.com/@getpara/evm-wallet-connectors/-/evm-wallet-connectors-3.30.0.tgz#d8fc56c0b437cc8b906e9a2bc40292e79035c441"
-  integrity sha512-uycM7ofkVONFJfxGbsALg6blHw6gCfey8qpDIoG0dHUUvlMznnZQxdNV4D/iWt5hqAfgPjOGeNzYHT3s9DLLLQ==
+"@getpara/core-sdk@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/core-sdk/-/core-sdk-3.31.0.tgz#57ddd54835831faa87d1a1608921f2a9e1277a19"
+  integrity sha512-sP81iE0C5OXK/7tRGZ/8hAp1N85xE7X+FvMxgBcNNXg6eRKQkK2N2YbFkjQGa8DgN4Wmj1cUtpj7b0pm78oyMw==
+  dependencies:
+    "@celo/utils" "^8.0.2"
+    "@getpara/shared" "^1.47.0"
+    "@getpara/user-management-client" "3.31.0"
+    "@noble/curves" "^1.9.7"
+    "@noble/hashes" "^1.5.0"
+    "@opentelemetry/api" "^1.9.1"
+    "@opentelemetry/context-zone" "^2.9.0"
+    "@opentelemetry/core" "^2.9.0"
+    "@opentelemetry/exporter-trace-otlp-http" "^0.220.0"
+    "@opentelemetry/instrumentation" "^0.220.0"
+    "@opentelemetry/instrumentation-xml-http-request" "^0.220.0"
+    "@opentelemetry/otlp-transformer" "^0.220.0"
+    "@opentelemetry/resources" "^2.9.0"
+    "@opentelemetry/sdk-trace-base" "^2.9.0"
+    "@opentelemetry/semantic-conventions" "^1.40.0"
+    "@scure/base" "^1.2.6"
+    "@types/node-forge" "^1.3.11"
+    axios "^1.8.4"
+    buffer "6.0.3"
+    libphonenumber-js "^1.11.7"
+    node-forge "^1.4.0"
+    uuid "^11.1.1"
+    xstate "^5.24.0"
+
+"@getpara/evm-wallet-connectors@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/evm-wallet-connectors/-/evm-wallet-connectors-3.31.0.tgz#2b7ef6d34575e16717965f5230b6dbe550b78340"
+  integrity sha512-LLeofbxCXPu0obTl4/gx2YZOi/1KwCYNcyNzBw509dCFvIpTamXQMUYhjUoozprLvEIVvqIN6CJekXDQeJKfhg==
   dependencies:
     "@coinbase/wallet-sdk" "4.3.0"
-    "@getpara/react-common" "3.30.0"
-    "@getpara/wagmi-v2-connector" "3.30.0"
-    "@getpara/web-sdk" "3.30.0"
+    "@getpara/react-common" "3.31.0"
+    "@getpara/wagmi-v2-connector" "3.31.0"
+    "@getpara/web-sdk" "3.31.0"
     "@safe-global/safe-apps-provider" "0.18.6"
     "@safe-global/safe-apps-sdk" "9.1.0"
     "@walletconnect/ethereum-provider" "2.23.0"
@@ -3008,6 +3037,14 @@
   dependencies:
     "@getpara/user-management-client" "3.30.0"
     "@getpara/web-sdk" "3.30.0"
+
+"@getpara/react-common@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/react-common/-/react-common-3.31.0.tgz#8308c197414d9df4f033d9bac2a93b5e46572de1"
+  integrity sha512-QDLfMfngHWBE6dVcsXeU6gwKmw4Vf4et7011SOE9jH/uzOu+OisNWNd6ZHLKzLn1NIZmzhbaewZUekcKnkgizQ==
+  dependencies:
+    "@getpara/user-management-client" "3.31.0"
+    "@getpara/web-sdk" "3.31.0"
 
 "@getpara/react-component-library@3.30.0":
   version "3.30.0"
@@ -3079,7 +3116,7 @@
     web-vitals "^5.2.0"
     zustand "^4.5.2"
 
-"@getpara/shared@^1.46.0":
+"@getpara/shared@^1.46.0", "@getpara/shared@^1.47.0":
   version "1.47.0"
   resolved "https://registry.yarnpkg.com/@getpara/shared/-/shared-1.47.0.tgz#32acf29cf9d878c9bed27b5d1add076275860aef"
   integrity sha512-O3O2cPxfzdaSGP2vPjFTceyrbdSNJhlG8ekHe6sOU5Cv2ADeo5J5XIyO21d/mLlMiqkHZtNL1WhxTemyWsz42w==
@@ -3097,20 +3134,31 @@
     axios-retry "^4.5.0"
     libphonenumber-js "^1.11.7"
 
-"@getpara/viem-v2-integration@3.30.0":
-  version "3.30.0"
-  resolved "https://registry.yarnpkg.com/@getpara/viem-v2-integration/-/viem-v2-integration-3.30.0.tgz#11a1f16d20010c8c31cdc878893a0398e6579f00"
-  integrity sha512-LJBakZ9NwrnXKcRY1LhJVi97rg/0hAWPBuYCW7Z+RSXG554KHoT5RL/N50s0+C6nI8G9huAWeoqcB/A2d8Kaxg==
+"@getpara/user-management-client@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/user-management-client/-/user-management-client-3.31.0.tgz#2733681dd39e6fcd93a69387c3c4d6db8ba77070"
+  integrity sha512-WuKcbWCbh/G7fmBvsY+gP3XvFshABNP4md9Fh1kn6i0AYfFt3mhoxZpDzofi997BE4YDOxnHKLSOvsG6zIy69A==
   dependencies:
-    "@getpara/core-sdk" "3.30.0"
+    "@getpara/shared" "^1.47.0"
+    "@opentelemetry/api" "^1.9.1"
+    axios "^1.8.4"
+    axios-retry "^4.5.0"
+    libphonenumber-js "^1.11.7"
 
-"@getpara/wagmi-v2-connector@3.30.0":
-  version "3.30.0"
-  resolved "https://registry.yarnpkg.com/@getpara/wagmi-v2-connector/-/wagmi-v2-connector-3.30.0.tgz#eaa22dd9875d624a8bb0470eb325d24a490d0949"
-  integrity sha512-Bpa/qeNuhl+Z77SofsyIDHNZ5B6VrpJp5k8Aj1v1I2sAbysMYQUnI/1vCOWVmmTemaYx3g6C5rGGnIdJuxCPxg==
+"@getpara/viem-v2-integration@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/viem-v2-integration/-/viem-v2-integration-3.31.0.tgz#bf389b42b6816ec24756e2b6a2dc0a00674071fe"
+  integrity sha512-uAH25SsCXfkJy10dFO8xG0NH7I6m6e/rpnHxcorIsoS5AWjXIRLMS9deOlwe6HZ0f4E9i6RAlewORwh7ZSPf0Q==
   dependencies:
-    "@getpara/viem-v2-integration" "3.30.0"
-    "@getpara/web-sdk" "3.30.0"
+    "@getpara/core-sdk" "3.31.0"
+
+"@getpara/wagmi-v2-connector@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/wagmi-v2-connector/-/wagmi-v2-connector-3.31.0.tgz#347bd034b380da137cf303ce2af0b59db4be0321"
+  integrity sha512-8lDEXwKqnX5trAoxeIRBxBIdYW2pXjHnOS8u+ix2MPHYA9/VDjmsINTl1sV3Nzti8DQ/+5KAP7hkSNOGiO1OsA==
+  dependencies:
+    "@getpara/viem-v2-integration" "3.31.0"
+    "@getpara/web-sdk" "3.31.0"
     eventemitter3 "^5.0.1"
 
 "@getpara/web-sdk@3.30.0":
@@ -3120,6 +3168,21 @@
   dependencies:
     "@getpara/core-sdk" "3.30.0"
     "@getpara/user-management-client" "3.30.0"
+    "@opentelemetry/api" "^1.9.1"
+    "@scure/base" "^1.2.6"
+    buffer "6.0.3"
+    cbor-web "^9.0.2"
+    node-forge "^1.4.0"
+    ua-parser-js "^2.0.2"
+    uuid "^11.1.1"
+
+"@getpara/web-sdk@3.31.0":
+  version "3.31.0"
+  resolved "https://registry.yarnpkg.com/@getpara/web-sdk/-/web-sdk-3.31.0.tgz#6c98d8e618f4eef7934e3c80383a2c825e26ed63"
+  integrity sha512-XkVK6wMSAHfhPqiqetYhpaBe728gnHoBLtAFkw5uXjQtXlylW+ZiQKJEwT3Nq4oxp2CsfutmyINJaga1t5CfEg==
+  dependencies:
+    "@getpara/core-sdk" "3.31.0"
+    "@getpara/user-management-client" "3.31.0"
     "@opentelemetry/api" "^1.9.1"
     "@scure/base" "^1.2.6"
     buffer "6.0.3"
