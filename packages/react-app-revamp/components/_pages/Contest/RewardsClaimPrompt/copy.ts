@@ -12,15 +12,15 @@ export const CLAIM_PROMPT_COPY = {
 interface WinCopy {
   bar: string;
   sheetTitle: string;
-  sheetBody: string;
+  sheetBody: string | null;
 }
 
 export const winCopy = (isCreator: boolean, distributions: Distribution[]): WinCopy => {
   if (isCreator) {
     return {
       bar: "your rewards are ready",
-      sheetTitle: "rewards ready",
-      sheetBody: "your rewards from this contest are ready to claim.",
+      sheetTitle: "you won",
+      sheetBody: null,
     };
   }
 
@@ -28,13 +28,13 @@ export const winCopy = (isCreator: boolean, distributions: Distribution[]): WinC
     return {
       bar: "you backed the winner",
       sheetTitle: "you won",
-      sheetBody: "you backed the winning entry. your share of the pot is ready.",
+      sheetBody: "you backed the winning entry.",
     };
   }
 
   return {
     bar: "you backed a winning entry",
     sheetTitle: "you won",
-    sheetBody: "you backed a winning entry. your share of the pot is ready.",
+    sheetBody: "you backed a winning entry.",
   };
 };

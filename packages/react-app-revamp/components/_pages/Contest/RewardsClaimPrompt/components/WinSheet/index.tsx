@@ -10,7 +10,7 @@ interface WinSheetProps {
   isOpen: boolean;
   amountLabel: string;
   title: string;
-  body: string;
+  body: string | null;
   onClaim: () => void;
   onClose: () => void;
 }
@@ -25,13 +25,13 @@ const WinSheet: FC<WinSheetProps> = ({ isOpen, amountLabel, title, body, onClaim
           <p className="whitespace-nowrap font-sabo-filled text-[46px] leading-none text-primary-10">{amountLabel}</p>
         </ScaleToFit>
       </div>
-      <p className="mt-3.5 max-w-[300px] text-[15px] leading-snug text-neutral-12">{body}</p>
+      {body && <p className="mt-3.5 max-w-[300px] text-[15px] leading-snug text-neutral-12">{body}</p>}
       <button
         type="button"
         onClick={onClaim}
         className="mt-5 h-13 w-full rounded-full bg-gradient-purple text-[17px] font-bold text-true-black"
       >
-        {CLAIM_PROMPT_COPY.claim} {amountLabel}
+        {CLAIM_PROMPT_COPY.claim}
       </button>
       <button
         type="button"
