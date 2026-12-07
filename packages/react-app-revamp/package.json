@@ -25,7 +25,7 @@
     "@lifi/widget": "4.10.3",
     "@lifi/widget-provider-ethereum": "4.1.10",
     "@mysten/dapp-kit": "0.20.0",
-    "@next/third-parties": "15.5.29",
+    "@next/third-parties": "16.5.0",
     "@solana/wallet-adapter-react": "0.15.40",
     "@supabase/supabase-js": "2.120.0",
     "@tailwindcss/postcss": "4.3.5",
