@@ -3025,10 +3025,10 @@
   resolved "https://registry.yarnpkg.com/@funkit/chains/-/chains-3.0.0.tgz#c7e82f0c937e95c903cb95a75874dfa770120d57"
   integrity sha512-YZJHfP5Py0CN5uuajMlY17yzJVRtp7zCShgJ1CakcwP7TR6XlkZXmfhf8NnPc+fBUJhBiVxYI30SGw/DN4/uoA==
 
-"@funkit/connect-core@18.1.0":
-  version "18.1.0"
-  resolved "https://registry.yarnpkg.com/@funkit/connect-core/-/connect-core-18.1.0.tgz#e353ee8e3c84f2173d46a745ef68f5eaa7dda6c1"
-  integrity sha512-/qUjv5udc3wM9iG25hm205RZ8h1w2gVLVMhSfiNPB3iVBFXnubB2RINqM7Geg9w0uMZXWK+8eVZh1M0kaqbEsQ==
+"@funkit/connect-core@18.2.0":
+  version "18.2.0"
+  resolved "https://registry.yarnpkg.com/@funkit/connect-core/-/connect-core-18.2.0.tgz#c3816b0139bee66316f950e16edad1e5224d12d3"
+  integrity sha512-iiP7hxe+CAUDQ67gPAszcD3hYA2Cy3gt/D79/+IdM0NcoMXLUeIYzX5eKI43XRsU/hJYE9XAPCTu4of3EePt+A==
   dependencies:
     "@fun-xyz/fiat-contract" "0.71.0"
     "@funkit/api-base" "11.1.0"
@@ -3041,17 +3041,17 @@
     libphonenumber-js "1.13.6"
     uuid "^11.1.1"
 
-"@funkit/connect@13.3.5":
-  version "13.3.5"
-  resolved "https://registry.yarnpkg.com/@funkit/connect/-/connect-13.3.5.tgz#5a3346f2e3f071dddc154e9d80a833e3c02508b1"
-  integrity sha512-2nVsRh8NRUEP/3MXPEznQmJRzCMF+AFe4aRcNSrRoZUNTfk1FoHI+B5t34BWtOWea4JyM1HmQcKzpIkM7CnKNw==
+"@funkit/connect@13.3.6":
+  version "13.3.6"
+  resolved "https://registry.yarnpkg.com/@funkit/connect/-/connect-13.3.6.tgz#cba7aea4163a99f17de5eea27124b397128e31e9"
+  integrity sha512-05jkZemQwX5YnxG/T46WCHw3so6ozYCm1SpNVm/+ib5So/r+7bxfU+srNqfF1axy2+hHLEMZIhci1YzsrpmERA==
   dependencies:
     "@aave-dao/aave-address-book" "^4.49.9"
     "@aave/client" "^0.9.3"
     "@datadog/browser-logs" "5.22.0"
     "@funkit/api-base" "11.1.0"
     "@funkit/chains" "3.0.0"
-    "@funkit/connect-core" "18.1.0"
+    "@funkit/connect-core" "18.2.0"
     "@funkit/fun-relay" "4.3.0"
     "@funkit/utils" "5.1.3"
     "@moonpay/platform-sdk-web" "1.31.1"
