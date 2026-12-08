@@ -1,18 +1,29 @@
-import useRewardsIndicator from "@hooks/useRewardsIndicator";
+import { useClaimableAmountLabel } from "@components/_pages/Contest/RewardsClaimPrompt/hooks/useClaimableAmountLabel";
+import useClaimableRewards from "@hooks/useClaimableRewards";
 import { motion } from "motion/react";
+import { FC } from "react";
+import RewardsTabClaim from "./components/RewardsTabClaim";
 
-const RewardsTabIndicator = () => {
-  const hasReleasableRewards = useRewardsIndicator();
+interface RewardsTabIndicatorProps {
+  isActive: boolean;
+}
 
-  if (!hasReleasableRewards) return null;
+const RewardsTabIndicator: FC<RewardsTabIndicatorProps> = ({ isActive }) => {
+  const { distributions, chainName } = useClaimableRewards();
+  const amountLabel = useClaimableAmountLabel(distributions, chainName);
+
+  if (distributions.length === 0) return null;
 
   return (
-    <motion.span
-      className="block w-2 h-2 rounded-full bg-negative-9"
-      initial={{ scale: 0 }}
-      animate={{ scale: 1 }}
-      transition={{ type: "spring", stiffness: 400, damping: 20 }}
-    />
+    <>
+      <motion.span
+        className={`absolute -top-1 -right-3 block w-2 h-2 rounded-full bg-negative-9 ${amountLabel ? "md:hidden" : ""}`}
+        initial={{ scale: 0 }}
+        animate={{ scale: 1 }}
+        transition={{ type: "spring", stiffness: 400, damping: 20 }}
+      />
+      {amountLabel && !isActive && <RewardsTabClaim amountLabel={amountLabel} />}
+    </>
   );
 };
 

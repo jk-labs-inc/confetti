@@ -35,7 +35,7 @@ const ContestTabs: FC<ContestTabsProps> = ({ tab, excludeTabs = [], onChange, ri
       activeTab={tab}
       onChange={handleChange}
       rightContent={rightContent}
-      indicators={{ [Tab.Rewards]: <RewardsTabIndicator /> }}
+      indicators={{ [Tab.Rewards]: <RewardsTabIndicator isActive={tab === Tab.Rewards} /> }}
     />
   );
 };

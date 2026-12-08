@@ -97,7 +97,7 @@ const Tabs: FC<TabsProps> = ({ tabs, activeTab, onChange, optionalInfo, indicato
                 </motion.span>
               )}
             </motion.span>
-            {indicators?.[tab] && <span className="absolute -top-1 -right-3">{indicators[tab]}</span>}
+            {indicators?.[tab]}
           </motion.div>
         ))}
         {rightContent && <div className="ml-auto flex items-center gap-3">{rightContent}</div>}
