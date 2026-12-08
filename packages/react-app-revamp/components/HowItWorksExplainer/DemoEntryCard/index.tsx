@@ -1,4 +1,5 @@
 import ProposalLayoutGallery from "@components/_pages/ProposalContent/components/ProposalLayout/Gallery";
+import WinnerFrameConfetti from "@components/_pages/ProposalContent/components/WinnerCelebration/WinnerFrameConfetti";
 import WinnerRing from "@components/_pages/ProposalContent/components/WinnerCelebration/WinnerRing";
 import RealFrame from "@components/HowItWorksExplainer/RealFrame";
 import { DEMO_CARD_PROPS, ENTRY_CARD_LAYOUT_WIDTH_PX, demoProposal } from "@components/HowItWorksExplainer/realProps";
@@ -38,6 +39,7 @@ const DemoEntryCard: FC<DemoEntryCardProps> = ({
     >
       <div className="relative">
         {isCrowned && <WinnerRing />}
+        {isCrowned && <WinnerFrameConfetti />}
         <div className="relative z-[1]">
           <ProposalLayoutGallery
             {...DEMO_CARD_PROPS}

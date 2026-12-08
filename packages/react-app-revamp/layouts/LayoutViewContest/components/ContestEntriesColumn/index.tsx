@@ -4,7 +4,8 @@ import { CSSProperties, FC, ReactNode, useState } from "react";
 import { useEntriesReady } from "../../hooks/useEntriesReady";
 import { EntriesScrollRootContext, InEntriesColumnContext } from "./context";
 
-const WINNER_OVERHANG_ROOM_CLASS_NAME = "-mt-3 pt-3 -mx-1 px-1";
+const WINNER_OVERHANG_ROOM_CLASS_NAME = "-mt-3 pt-3 -mx-4 px-4";
+const WINNER_BADGE_ROOM_CLASS_NAME = "pt-3";
 const BOTTOM_FADE = "linear-gradient(to bottom, #000 calc(100% - 3rem), transparent)";
 const BOTTOM_FADE_STYLE: CSSProperties = { maskImage: BOTTOM_FADE, WebkitMaskImage: BOTTOM_FADE };
 
@@ -19,7 +20,9 @@ const ContestEntriesColumn: FC<ContestEntriesColumnProps> = ({ scrollMode, heade
   const isVotingClosed = useContestStatusStore(state => state.contestStatus) === ContestStatus.VotingClosed;
   const entries = isReady ? (
     <InEntriesColumnContext.Provider value>
-      <ListProposals />
+      <div className={isVotingClosed ? WINNER_BADGE_ROOM_CLASS_NAME : undefined}>
+        <ListProposals />
+      </div>
     </InEntriesColumnContext.Provider>
   ) : null;
 
