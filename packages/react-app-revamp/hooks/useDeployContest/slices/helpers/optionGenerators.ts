@@ -60,6 +60,7 @@ const HOUR_DURATION_OPTIONS: TimingOption[] = Array.from({ length: 6 }, (_, i) =
 }));
 
 const ONE_DAY_IN_HOURS = 24;
+const THREE_DAYS_IN_HOURS = 3 * ONE_DAY_IN_HOURS;
 const SEVEN_DAYS_IN_HOURS = 7 * ONE_DAY_IN_HOURS;
 
 export const DURATION_OPTIONS: TimingOption[] = [
@@ -67,6 +68,10 @@ export const DURATION_OPTIONS: TimingOption[] = [
   {
     label: "1 day",
     value: ONE_DAY_IN_HOURS.toString(),
+  },
+  {
+    label: "3 days",
+    value: THREE_DAYS_IN_HOURS.toString(),
   },
   {
     label: "7 days",
