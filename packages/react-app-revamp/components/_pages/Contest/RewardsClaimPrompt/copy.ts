@@ -5,6 +5,7 @@ const WINNING_RANK = 1;
 export const CLAIM_PROMPT_COPY = {
   toClaim: "to claim",
   claim: "claim",
+  claimMyRewards: "claim my rewards",
   claiming: "claiming...",
   later: "later",
 };

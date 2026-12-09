@@ -6,11 +6,13 @@ interface TabsProps {
   activeTab: string;
   onChange?: (tab: string) => void;
   optionalInfo?: Record<string, number>;
-  indicators?: Record<string, ReactNode>;
+  labels?: Record<string, ReactNode>;
   rightContent?: ReactNode;
 }
 
-const Tabs: FC<TabsProps> = ({ tabs, activeTab, onChange, optionalInfo, indicators, rightContent }) => {
+const INDICATOR_SPRING = { type: "spring", stiffness: 400, damping: 35, mass: 1.2 } as const;
+
+const Tabs: FC<TabsProps> = ({ tabs, activeTab, onChange, optionalInfo, labels, rightContent }) => {
   const [currentTab, setCurrentTab] = useState<string>(activeTab);
   const tabRefs = useRef<(HTMLDivElement | null)[]>([]);
   const indicatorX = useMotionValue(0);
@@ -20,24 +22,20 @@ const Tabs: FC<TabsProps> = ({ tabs, activeTab, onChange, optionalInfo, indicato
   const inactiveColor = "#6A6A6A";
 
   useEffect(() => {
-    const activeTabIndex = tabs.findIndex(tab => tab === currentTab);
-    const activeTabRef = tabRefs.current[activeTabIndex];
+    const activeTabRef = tabRefs.current[tabs.findIndex(tab => tab === currentTab)];
 
-    if (activeTabRef) {
-      animate(indicatorX, activeTabRef.offsetLeft, {
-        type: "spring",
-        stiffness: 400,
-        damping: 35,
-        mass: 1.2,
-      });
+    if (!activeTabRef) return;
 
-      animate(indicatorWidth, activeTabRef.offsetWidth, {
-        type: "spring",
-        stiffness: 400,
-        damping: 35,
-        mass: 1.2,
-      });
-    }
+    const moveIndicator = () => {
+      animate(indicatorX, activeTabRef.offsetLeft, INDICATOR_SPRING);
+      animate(indicatorWidth, activeTabRef.offsetWidth, INDICATOR_SPRING);
+    };
+
+    moveIndicator();
+
+    const tabResize = new ResizeObserver(moveIndicator);
+    tabRefs.current.forEach(tabRef => tabRef && tabResize.observe(tabRef));
+    return () => tabResize.disconnect();
   }, [currentTab, tabs, indicatorX, indicatorWidth]);
 
   const handleTabChange = (tab: string) => {
@@ -85,7 +83,7 @@ const Tabs: FC<TabsProps> = ({ tabs, activeTab, onChange, optionalInfo, indicato
                 willChange: "color, opacity",
               }}
             >
-              {tab}
+              {labels?.[tab] ?? tab}
               {optionalInfo?.[tab] !== undefined && (
                 <motion.span
                   className="text-[16px] ml-1"
@@ -97,7 +95,6 @@ const Tabs: FC<TabsProps> = ({ tabs, activeTab, onChange, optionalInfo, indicato
                 </motion.span>
               )}
             </motion.span>
-            {indicators?.[tab]}
           </motion.div>
         ))}
         {rightContent && <div className="ml-auto flex items-center gap-3">{rightContent}</div>}

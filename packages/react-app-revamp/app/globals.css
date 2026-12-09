@@ -165,7 +165,6 @@
   --animate-caret-blink: caret-blink 1.06s linear infinite;
   --animate-coin-glint: coin-glint 4s ease-in-out infinite;
   --animate-confetti-spark: confetti-spark 5s ease-in-out infinite;
-  --animate-nudge-right: nudge-right 3s ease-in-out infinite;
 
   /* Scale */
   --scale-120: 1.1;
@@ -416,17 +415,6 @@
     93% {
       scale: 0.8;
       opacity: 1;
-    }
-  }
-
-  @keyframes nudge-right {
-    0%,
-    80%,
-    100% {
-      translate: 0 0;
-    }
-    90% {
-      translate: 3px 0;
     }
   }
 }

@@ -29,9 +29,9 @@ const WinSheet: FC<WinSheetProps> = ({ isOpen, amountLabel, title, body, onClaim
       <button
         type="button"
         onClick={onClaim}
-        className="mt-5 h-13 w-full rounded-full bg-gradient-purple text-[17px] font-bold text-true-black"
+        className="mt-5 h-14 w-full rounded-full bg-gradient-purple text-[24px] font-bold text-true-black"
       >
-        {CLAIM_PROMPT_COPY.claim}
+        {CLAIM_PROMPT_COPY.claimMyRewards}
       </button>
       <button
         type="button"
