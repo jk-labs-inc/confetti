@@ -30,7 +30,7 @@
     "@supabase/supabase-js": "2.120.0",
     "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
-    "@tanstack/react-query": "5.108.6",
+    "@tanstack/react-query": "5.108.7",
     "@tanstack/react-virtual": "3.14.32",
     "@tiptap/core": "3.7.2",
     "@tiptap/extension-image": "3.7.2",
