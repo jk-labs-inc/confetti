@@ -3,6 +3,7 @@ import { Proposal } from "@components/_pages/ProposalContent";
 import ProposalLayoutGalleryRankOrPlaceholder from "@components/_pages/ProposalContent/components/ProposalLayout/Gallery/components/RankOrPlaceholder";
 import WinnerBadge from "@components/_pages/ProposalContent/components/WinnerCelebration/WinnerBadge";
 import WinnerConfetti from "@components/_pages/ProposalContent/components/WinnerCelebration/WinnerConfetti";
+import WinnerFrameConfetti from "@components/_pages/ProposalContent/components/WinnerCelebration/WinnerFrameConfetti";
 import { ENTRY_ACCENT_COLOR } from "@helpers/entryColors";
 import { ContestStateEnum, useContestStateStore } from "@hooks/useContestState/store";
 import { ContestStatus } from "@hooks/useContestStatus/store";
@@ -16,7 +17,7 @@ import EntryTitleArt from "./EntryTitleArt";
 import { parseEntry } from "./parseEntry";
 import ShadowCrossfade from "./ShadowCrossfade";
 
-const WINNER_FOIL_BG = "var(--background-image-gradient-gold)";
+const WINNER_FOIL_BG = "var(--color-neutral-17)";
 const RESTING_SHADOW = "0 0 0 1px rgba(255,255,255,0.22), 0 0 22px -2px rgba(255,255,255,0.26)";
 const TITLE_ART_STYLE: CSSProperties = { background: "linear-gradient(180deg, #1a1a1a 0%, #0c0c0c 54%, #050505 100%)" };
 const GRAIN_STYLE: CSSProperties = { backgroundImage: GRAIN_URL, backgroundSize: "120px 120px", opacity: 0.06 };
@@ -70,6 +71,7 @@ const EntryCard: FC<EntryCardProps> = ({
         </div>
       ) : null}
 
+      {isWinner ? <WinnerFrameConfetti /> : null}
       {isWinner ? <WinnerBadge variant="floating" /> : null}
 
       {centered ? (
