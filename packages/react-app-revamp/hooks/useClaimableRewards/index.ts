@@ -1,3 +1,5 @@
+import { Distribution } from "@components/_pages/Contest/Rewards/types";
+import { isSameAddress } from "@helpers/isSameAddress";
 import { useCancelRewards } from "@hooks/useCancelRewards";
 import { useContestStore } from "@hooks/useContest/store";
 import useContestConfigStore from "@hooks/useContestConfig/store";
@@ -9,7 +11,9 @@ import { ModuleType } from "lib/rewards/types";
 import { Abi } from "viem";
 import { useShallow } from "zustand/shallow";
 
-export function useRewardsIndicator(): boolean {
+const NO_DISTRIBUTIONS: Distribution[] = [];
+
+export function useClaimableRewards() {
   const { userAddress } = useWallet();
   const contestConfig = useContestConfigStore(useShallow(state => state.contestConfig));
   const contestStatus = useContestStatusStore(useShallow(state => state.contestStatus));
@@ -40,7 +44,16 @@ export function useRewardsIndicator(): boolean {
     claimedEnabled: false,
   });
 
-  return enabled && claimable.distributions.length > 0;
+  return {
+    distributions: enabled && claimable.distributions.length > 0 ? claimable.distributions : NO_DISTRIBUTIONS,
+    rewardsModuleAddress: rewards?.contractAddress as `0x${string}` | undefined,
+    rewardsModuleAbi: rewards?.abi,
+    chainId: contestConfig.chainId,
+    chainName: contestConfig.chainName,
+    contestAddress: contestConfig.address,
+    userAddress,
+    isCreator: isSameAddress(userAddress, contestAuthorEthereumAddress),
+  };
 }
 
-export default useRewardsIndicator;
+export default useClaimableRewards;

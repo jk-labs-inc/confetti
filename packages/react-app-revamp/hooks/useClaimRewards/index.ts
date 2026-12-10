@@ -4,9 +4,8 @@ import { getWagmiConfig } from "@getpara/evm-wallet-connectors";
 import { extractPathSegments } from "@helpers/extractPath";
 import { transform } from "@helpers/transform";
 import { useError } from "@hooks/useError";
-import { useWallet } from "@hooks/useWallet";
 import { useQueryClient } from "@tanstack/react-query";
-import { switchChain, waitForTransactionReceipt, writeContract } from "@wagmi/core";
+import { getChainId, switchChain, waitForTransactionReceipt, writeContract } from "@wagmi/core";
 import { updateRewardAnalytics } from "lib/analytics/rewards";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
@@ -28,7 +27,6 @@ export const useClaimRewards = ({
   chainId,
   userAddress,
 }: UseClaimRewardsProps) => {
-  const { chain: userChain } = useWallet();
   const asPath = usePathname();
   const { chainName, address: contestAddress } = extractPathSegments(asPath ?? "");
   const { handleError } = useError();
@@ -52,7 +50,7 @@ export const useClaimRewards = ({
     tokenAddress: string,
     tokenDecimals: number,
     voterAddress?: `0x${string}`,
-  ) => {
+  ): Promise<boolean> => {
     setLoading(payee, tokenAddress, true);
     setSuccess(payee, tokenAddress, false);
     toastLoading({
@@ -61,11 +59,11 @@ export const useClaimRewards = ({
     });
     const amountReleasableFormatted = transform(tokenBalance, tokenAddress, tokenDecimals);
 
-    if (userChain?.id && userChain?.id !== chainId) {
-      await switchChain(getWagmiConfig(), { chainId });
-    }
-
     try {
+      if (getChainId(getWagmiConfig()) !== chainId) {
+        await switchChain(getWagmiConfig(), { chainId });
+      }
+
       const args = tokenAddress === "native" ? [voterAddress, payee] : [tokenAddress, voterAddress, payee];
 
       const hash = await writeContract(getWagmiConfig(), {
@@ -84,8 +82,10 @@ export const useClaimRewards = ({
         message: "Rewards claimed successfully!",
       });
 
-      queryClient.invalidateQueries({ queryKey: ["claimableRewards", contractRewardsModuleAddress] });
-      queryClient.invalidateQueries({ queryKey: ["claimedRewards", contractRewardsModuleAddress] });
+      await Promise.all([
+        queryClient.invalidateQueries({ queryKey: ["claimableRewards", contractRewardsModuleAddress] }),
+        queryClient.invalidateQueries({ queryKey: ["claimedRewards", contractRewardsModuleAddress] }),
+      ]);
 
       try {
         await updateRewardAnalytics({
@@ -100,9 +100,12 @@ export const useClaimRewards = ({
       } catch (error) {
         console.error("Error while updating reward analytics", error);
       }
+
+      return true;
     } catch (error) {
       handleError(error, "Error while claiming rewards");
       setLoading(payee, tokenAddress, false);
+      return false;
     }
   };
 

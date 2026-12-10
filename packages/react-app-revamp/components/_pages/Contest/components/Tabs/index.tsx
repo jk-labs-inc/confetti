@@ -1,6 +1,6 @@
 import Tabs from "@components/UI/Tabs";
 import { FC, ReactNode, useEffect } from "react";
-import RewardsTabIndicator from "./components/RewardsTabIndicator";
+import RewardsTabLabel from "./components/RewardsTabLabel";
 
 export enum Tab {
   Contest = "Contest",
@@ -35,7 +35,7 @@ const ContestTabs: FC<ContestTabsProps> = ({ tab, excludeTabs = [], onChange, ri
       activeTab={tab}
       onChange={handleChange}
       rightContent={rightContent}
-      indicators={{ [Tab.Rewards]: <RewardsTabIndicator /> }}
+      labels={{ [Tab.Rewards]: <RewardsTabLabel label={Tab.Rewards} /> }}
     />
   );
 };
