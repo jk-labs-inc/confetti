@@ -2,6 +2,7 @@ import MobileInsightsRow from "@components/_pages/Contest/MobileInsightsRow";
 import MobileLeaderboardProvider from "@components/_pages/Contest/MobileLeaderboard/Provider";
 import MobileMarketSheet from "@components/_pages/Contest/MobileMarketSheet";
 import MobileStatLine from "@components/_pages/Contest/MobileStatLine";
+import RewardsClaimPrompt from "@components/_pages/Contest/RewardsClaimPrompt";
 import { MarketSheetSegment } from "@components/_pages/Contest/MobileMarketSheet/constants";
 import VotingActionBar from "@components/VotingActionBar";
 import { useHasLeaderboard } from "@hooks/useContestLeaderboard";
@@ -19,7 +20,9 @@ interface SheetState {
 const CLOSED_SHEET: SheetState = { isOpen: false, segment: MarketSheetSegment.Leaderboard };
 
 const ContestMobileLayout: FC = () => {
-  const isVotingOpen = useContestStatusStore(state => state.contestStatus) === ContestStatus.VotingOpen;
+  const contestStatus = useContestStatusStore(state => state.contestStatus);
+  const isVotingOpen = contestStatus === ContestStatus.VotingOpen;
+  const isVotingClosed = contestStatus === ContestStatus.VotingClosed;
   const isCanceled = useContestStateStore(state => state.contestState) === ContestStateEnum.Canceled;
   const hasLeaderboard = useHasLeaderboard();
   const isTweetContest = isTweetEntryPreview(useEnabledEntryPreview());
@@ -40,6 +43,7 @@ const ContestMobileLayout: FC = () => {
         {isTweetContest && insightsRow}
         <ContestMobileEntryCard footer={isTweetContest ? null : insightsRow} />
         {isVotingOpen && !isCanceled && <VotingActionBar />}
+        {isVotingClosed && !isCanceled && <RewardsClaimPrompt />}
       </div>
       <MobileMarketSheet
         isOpen={sheet.isOpen}
