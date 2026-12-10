@@ -258,22 +258,22 @@ contract ContestTest is Test {
 
     function testVoteExpCurve1() public {
         vm.warp(1681665000);
-        assertEq(payPerVoteNativeExpCurveContest.currentPricePerVote(), 312000000000000); // 49.8% of way through
+        assertEq(payPerVoteNativeExpCurveContest.currentPricePerVote(), 299000000000000); // 49.8% of way through
     }
 
     function testVoteExpCurve2() public {
         vm.warp(1681670000);
-        assertEq(payPerVoteNativeExpCurveContest.currentPricePerVote(), 975000000000000); // 99.6% of way through
+        assertEq(payPerVoteNativeExpCurveContest.currentPricePerVote(), 962000000000000); // 99.6% of way through
     }
 
     function testVoteLogCurve1() public {
         vm.warp(1681665000);
-        assertEq(payPerVoteLogCurveContest.currentPricePerVote(), 548000000000000); // 49.8% of way through
+        assertEq(payPerVoteLogCurveContest.currentPricePerVote(), 532000000000000); // 49.8% of way through
     }
 
     function testVoteLogCurve2() public {
         vm.warp(1681670000);
-        assertEq(payPerVoteLogCurveContest.currentPricePerVote(), 996000000000000); // 99.6% of way through
+        assertEq(payPerVoteLogCurveContest.currentPricePerVote(), 991000000000000); // 99.6% of way through
     }
 
     function testCreatorCancelBeforeFirstVote() public {

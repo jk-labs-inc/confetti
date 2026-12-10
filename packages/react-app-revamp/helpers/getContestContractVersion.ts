@@ -73,6 +73,7 @@ import UpdateVotingLimitContract from "@contracts/bytecodeAndAbi/Contest.6.21.up
 import CheckProposalExistsContract from "@contracts/bytecodeAndAbi/Contest.6.22.checkProposalExists.sol/Contest.json";
 import DisallowAllNonWholeVotesContract from "@contracts/bytecodeAndAbi/Contest.6.23.disallowAllNonWholeVotes.sol/Contest.json";
 import IntegrateWithTempoContract from "@contracts/bytecodeAndAbi/Contest.6.24.integrateWithTempo.sol/Contest.json";
+import UpdateCurveIntervalContract from "@contracts/bytecodeAndAbi/Contest.6.25.updateCurveInterval.sol/Contest.json";
 import DeployedContestContract from "@contracts/bytecodeAndAbi/Contest.sol/Contest.json";
 import { MAX_TIME_TO_WAIT_FOR_RPC, executeWithTimeout } from "./timeout";
 import { createTransport } from "@config/wagmi/chains";
@@ -85,6 +86,7 @@ type ContractData = {
 };
 
 const VERSION_TO_CONTRACT: Record<string, ContractData> = {
+  "6.25": UpdateCurveIntervalContract,
   "6.24": IntegrateWithTempoContract,
   "6.23": DisallowAllNonWholeVotesContract,
   "6.22": CheckProposalExistsContract,
