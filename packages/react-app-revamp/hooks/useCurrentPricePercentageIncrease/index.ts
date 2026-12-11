@@ -1,8 +1,10 @@
 import usePriceCurveMultiple from "@hooks/usePriceCurveMultiple";
 import { PriceCurveType } from "@hooks/useDeployContest/types";
-import { calculateDynamicLogPercentage, calculateStaticMinuteToMinutePercentage } from "lib/priceCurve";
+import { calculateDynamicLogPercentage, calculateStaticStepPercentage } from "lib/priceCurve";
 import { useMemo } from "react";
 import { Abi, formatEther } from "viem";
+
+const SECONDS_PER_MINUTE = 60;
 
 interface CurrentPricePercentageIncreaseParams {
   address: string;
@@ -10,6 +12,7 @@ interface CurrentPricePercentageIncreaseParams {
   chainId: number;
   costToVote: bigint;
   totalVotingMinutes: number;
+  updateIntervalSeconds: number;
   priceCurveType?: PriceCurveType;
   votingTimeLeft?: number;
   enabled?: boolean;
@@ -28,6 +31,7 @@ const useCurrentPricePercentageIncrease = ({
   enabled = true,
   costToVote,
   totalVotingMinutes,
+  updateIntervalSeconds,
   priceCurveType = PriceCurveType.Exponential,
   votingTimeLeft = 0,
 }: CurrentPricePercentageIncreaseParams): CurrentPricePercentageIncreaseResponse => {
@@ -42,10 +46,15 @@ const useCurrentPricePercentageIncrease = ({
     enabled,
   });
 
-  const minutesLeft = Math.max(0, Math.floor(votingTimeLeft / 60));
+  const totalVotingSeconds = totalVotingMinutes * SECONDS_PER_MINUTE;
+  const totalSteps = updateIntervalSeconds > 0 ? totalVotingSeconds / updateIntervalSeconds : 0;
+  const elapsedSteps =
+    updateIntervalSeconds > 0
+      ? Math.max(0, Math.floor((totalVotingSeconds - votingTimeLeft) / updateIntervalSeconds))
+      : 0;
 
   const currentPricePercentageData = useMemo(() => {
-    if (!costToVote || !priceCurveMultiple || isMultipleLoading || totalVotingMinutes <= 0) {
+    if (!costToVote || !priceCurveMultiple || isMultipleLoading || totalSteps <= 0) {
       return null;
     }
 
@@ -54,14 +63,13 @@ const useCurrentPricePercentageIncrease = ({
       const costToVoteNumber = Number(formatEther(costToVote));
 
       if (priceCurveType === PriceCurveType.Logarithmic) {
-        const elapsedMinutes = Math.max(0, totalVotingMinutes - minutesLeft);
-        return calculateDynamicLogPercentage(Number(costToVote), multiple, totalVotingMinutes, elapsedMinutes);
+        return calculateDynamicLogPercentage(Number(costToVote), multiple, totalSteps, elapsedSteps);
       }
 
-      const { percentageIncrease, isBelowThreshold } = calculateStaticMinuteToMinutePercentage(
+      const { percentageIncrease, isBelowThreshold } = calculateStaticStepPercentage(
         costToVoteNumber,
         multiple,
-        totalVotingMinutes,
+        totalSteps,
       );
 
       return { percentageIncrease, isBelowThreshold };
@@ -69,7 +77,7 @@ const useCurrentPricePercentageIncrease = ({
       console.error("error", error);
       return null;
     }
-  }, [costToVote, priceCurveMultiple, isMultipleLoading, totalVotingMinutes, priceCurveType, minutesLeft]);
+  }, [costToVote, priceCurveMultiple, isMultipleLoading, totalSteps, priceCurveType, elapsedSteps]);
 
   const isLoading = isMultipleLoading;
   const isError = isMultipleError;

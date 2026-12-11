@@ -4,6 +4,7 @@ import useContestConfigStore from "@hooks/useContestConfig/store";
 import { PriceCurveType } from "@hooks/useDeployContest/types";
 import { ContestStatus, useContestStatusStore } from "@hooks/useContestStatus/store";
 import useCurrentPricePercentageIncrease from "@hooks/useCurrentPricePercentageIncrease";
+import { formatTimeToPriceUpdate, hasUpcomingPriceUpdate } from "lib/priceCurve/updateTiming";
 import { FC } from "react";
 import { useMediaQuery } from "react-responsive";
 import { useShallow } from "zustand/shallow";
@@ -36,6 +37,7 @@ const VotingQualifierAnyoneCanVoteExponentialTimer: FC<VotingQualifierAnyoneCanV
     chainId,
     costToVote: BigInt(costToVote ?? 0),
     totalVotingMinutes: getTotalVotingMinutes(),
+    updateIntervalSeconds: priceCurveUpdateInterval,
     priceCurveType,
     votingTimeLeft,
   });
@@ -44,18 +46,17 @@ const VotingQualifierAnyoneCanVoteExponentialTimer: FC<VotingQualifierAnyoneCanV
     return <p className="text-[12px] text-neutral-9">(start - {isMobile ? "finish" : "finish of voting"})</p>;
   }
 
-  // Hide timer in the last 60 seconds of voting
-  if (votingTimeLeft <= 60) {
+  if (!hasUpcomingPriceUpdate({ votingTimeLeft, updateIntervalSeconds: priceCurveUpdateInterval })) {
     return null;
   }
+
+  const timeToUpdate = formatTimeToPriceUpdate(secondsUntilNextUpdate, isMobile ? "sec" : "seconds");
 
   if (isError || !currentPricePercentageData || currentPricePercentageData.isBelowThreshold) {
     return (
       <div className="flex items-center gap-1">
         <ArrowLongUpIcon className="w-4 h-4 text-neutral-9" />
-        <p className="text-[12px] text-neutral-9">
-          in {secondsUntilNextUpdate} {isMobile ? "sec" : "seconds"}
-        </p>
+        <p className="text-[12px] text-neutral-9">in {timeToUpdate}</p>
       </div>
     );
   }
@@ -65,7 +66,7 @@ const VotingQualifierAnyoneCanVoteExponentialTimer: FC<VotingQualifierAnyoneCanV
       <div className="flex items-center">
         <ArrowLongUpIcon className="w-4 h-4 text-neutral-9" />
         <p className="text-[12px] text-neutral-9">
-          {currentPricePercentageData.percentageIncrease}% in {secondsUntilNextUpdate} sec
+          {currentPricePercentageData.percentageIncrease}% in {timeToUpdate}
         </p>
       </div>
     );
@@ -74,7 +75,7 @@ const VotingQualifierAnyoneCanVoteExponentialTimer: FC<VotingQualifierAnyoneCanV
   return (
     <div className="flex items-center gap-1">
       <p className="text-[12px] text-neutral-9">
-        | increases {currentPricePercentageData.percentageIncrease}% in {secondsUntilNextUpdate} seconds
+        | increases {currentPricePercentageData.percentageIncrease}% in {timeToUpdate}
       </p>
     </div>
   );
