@@ -3629,15 +3629,22 @@
   resolved "https://registry.yarnpkg.com/@lifeomic/attempt/-/attempt-3.1.0.tgz#7fc703559177b81a008b9d263e3d9a001d11d08a"
   integrity sha512-QZqem4QuAnAyzfz+Gj5/+SLxqwCAw2qmt7732ZXodr6VDWGeYLG6w1i/vYLa55JQM9wRuBKLmXmiZ2P0LtE5rw==
 
-"@lifi/sdk-provider-ethereum@^4.2.11":
-  version "4.2.11"
-  resolved "https://registry.yarnpkg.com/@lifi/sdk-provider-ethereum/-/sdk-provider-ethereum-4.2.11.tgz#f65cef149dfaff5e51751dac71a66a84ba42f634"
-  integrity sha512-zOr02kwhs+E9TVB2/uwhZwl/7/7CKdBzAPrfBMrGnAB8NJkZ3uW+qEK8EEQHLSt/iTCgAgMaidh5/IKfp9aI/w==
+"@lifi/sdk-provider-ethereum@^4.3.1":
+  version "4.4.0"
+  resolved "https://registry.yarnpkg.com/@lifi/sdk-provider-ethereum/-/sdk-provider-ethereum-4.4.0.tgz#43356a994549bf226d0f29d6a3e5782ff283d5ad"
+  integrity sha512-f1q551Z2/kwm3Tn/MbNIvWs3CZHTTKREVm8sa/5RpF9w1oxoDvX9GZPvTT625f15cE/ZkzCe2ZkMTNkSz4BnZg==
   dependencies:
-    "@lifi/sdk" "4.12.1"
-    viem "^2.57.7"
+    "@lifi/sdk" "4.15.0"
+    viem "^2.58.8"
 
-"@lifi/sdk@4.12.1", "@lifi/sdk@^4.12.1":
+"@lifi/sdk@4.15.0", "@lifi/sdk@^4.13.0":
+  version "4.15.0"
+  resolved "https://registry.yarnpkg.com/@lifi/sdk/-/sdk-4.15.0.tgz#7fa2a462d14456abbb5c8b8764af265e80620637"
+  integrity sha512-0gKj1Ria4jW9dDtvIjQhZKaVI3+ln4OVz1HK7aEW76W2592pQUmZP6/SN6LdLXQRYYoUhgspma8CIPuGUGrYiw==
+  dependencies:
+    "@lifi/types" "^20.5.0"
+
+"@lifi/sdk@^4.12.1":
   version "4.12.1"
   resolved "https://registry.yarnpkg.com/@lifi/sdk/-/sdk-4.12.1.tgz#81c04724950f8ae03f65f8700e0064db44cb10f3"
   integrity sha512-y3Ay06NU9h5siR41EIXJecoMu+A/rA8cXI2bE1QQ1akuDDa6qIVFy0/TDpYDGfEveDTJScfU8x0r5jzRR/aUxg==
@@ -3648,6 +3655,11 @@
   version "18.13.0"
   resolved "https://registry.yarnpkg.com/@lifi/types/-/types-18.13.0.tgz#e8f4ec2e3fd0d4735de0ffae510f546e5a089aef"
   integrity sha512-WHZTVeN6/ijMnducCNcEeW6uirVtNW86CrB6JKZki7hBgI0rg106nSuD+yf1599q4i7igezppS02Z+M6W6BPAA==
+
+"@lifi/types@^20.5.0":
+  version "20.5.0"
+  resolved "https://registry.yarnpkg.com/@lifi/types/-/types-20.5.0.tgz#d590ebefe6b19af468212a2702c7678496387144"
+  integrity sha512-8KkzqZlLtH64F2ojljrfEQisyU7XdtBK2MbUsDUVdNIE1SCuN1EPDJxL2sPhadVroCTQq8KcnkBQikpDUp5K/A==
 
 "@lifi/wallet-management@4.3.5":
   version "4.3.5"
@@ -3666,14 +3678,14 @@
     react-i18next "^17.1.0"
     zustand "^5.0.15"
 
-"@lifi/widget-provider-ethereum@4.1.10":
-  version "4.1.10"
-  resolved "https://registry.yarnpkg.com/@lifi/widget-provider-ethereum/-/widget-provider-ethereum-4.1.10.tgz#89d59dac7d0a9bf6e1d6c922f48a830425882fcb"
-  integrity sha512-9bqg6o4ZcX7/Ow0mcyyM1mk2ZkhGiofMCkv88xaWovkrKahS43vtSXApViN1uaIKWo7I1MwGztcRAySqeZ0u4Q==
+"@lifi/widget-provider-ethereum@4.2.0":
+  version "4.2.0"
+  resolved "https://registry.yarnpkg.com/@lifi/widget-provider-ethereum/-/widget-provider-ethereum-4.2.0.tgz#3ff2f628a9f64c74542387698cc379bcf9f9f6f1"
+  integrity sha512-2Af6cwvJlWB7tqA9g74M1GzqratGnZbWNhu0UKKtXICa7iLh23ttJ7IeKjOfi2UZAZHufiRRhp166xzlbCZ5VA==
   dependencies:
-    "@lifi/sdk" "^4.12.1"
-    "@lifi/sdk-provider-ethereum" "^4.2.11"
-    "@lifi/widget-provider" "4.6.2"
+    "@lifi/sdk" "^4.13.0"
+    "@lifi/sdk-provider-ethereum" "^4.3.1"
+    "@lifi/widget-provider" "4.7.0"
     viem ">=2.52.0"
 
 "@lifi/widget-provider@4.6.2":
@@ -3683,6 +3695,14 @@
   dependencies:
     "@lifi/sdk" "^4.12.1"
     zustand "^5.0.15"
+
+"@lifi/widget-provider@4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@lifi/widget-provider/-/widget-provider-4.7.0.tgz#92fe82c4df9986b30d8599f9e190dc9aba989599"
+  integrity sha512-hztN+ZxI3MQPOAa7wO1WxjOjFu8Z6og+rnPkttM2GJkmBGp+y/sQSUZ4Pndu6lV2avCv3ETwqc2DmpMsHYYqIA==
+  dependencies:
+    "@lifi/sdk" "^4.13.0"
+    zustand "^5.1.0"
 
 "@lifi/widget@4.10.3":
   version "4.10.3"
@@ -4147,6 +4167,13 @@
   version "1.8.0"
   resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.8.0.tgz#cee43d801fcef9644b11b8194857695acd5f815a"
   integrity sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==
+
+"@noble/post-quantum@0.4.1":
+  version "0.4.1"
+  resolved "https://registry.yarnpkg.com/@noble/post-quantum/-/post-quantum-0.4.1.tgz#c192781c1db9fd02f746efd16bc18cef3b0af37f"
+  integrity sha512-TRXjvnY9jAFNWbxOx+pKt21BNsCEWKFjMbIKwdx9CQXBudDanpY20EfOcooV7DIsRS/+Mf8D8utpUPjfGrQ8fA==
+  dependencies:
+    "@noble/hashes" "1.8.0"
 
 "@noble/secp256k1@1.7.1":
   version "1.7.1"
@@ -12183,20 +12210,6 @@ ox@0.14.45:
     abitype "^1.2.3"
     eventemitter3 "5.0.1"
 
-ox@0.14.56:
-  version "0.14.56"
-  resolved "https://registry.yarnpkg.com/ox/-/ox-0.14.56.tgz#f3020dde5b7e34af9a8cf85883044853ec87b3f0"
-  integrity sha512-Feinlj+deWEam6RIwurRE+eHZ2N3hoUb3AAjQ10BmxRCYIymfqNkv0eZ+4ln4GkgDmSGLD2rGtTMqsFYSVDC6w==
-  dependencies:
-    "@adraffy/ens-normalize" "^1.11.0"
-    "@noble/ciphers" "^1.3.0"
-    "@noble/curves" "1.9.1"
-    "@noble/hashes" "^1.8.0"
-    "@scure/bip32" "^1.7.0"
-    "@scure/bip39" "^1.6.0"
-    abitype "^1.2.3"
-    eventemitter3 "5.0.1"
-
 ox@0.14.67:
   version "0.14.67"
   resolved "https://registry.yarnpkg.com/ox/-/ox-0.14.67.tgz#c113fc3aa87194f7a45c68bbb8e58cae639d0476"
@@ -12220,6 +12233,21 @@ ox@0.14.7:
     "@noble/ciphers" "^1.3.0"
     "@noble/curves" "1.9.1"
     "@noble/hashes" "^1.8.0"
+    "@scure/bip32" "^1.7.0"
+    "@scure/bip39" "^1.6.0"
+    abitype "^1.2.3"
+    eventemitter3 "5.0.1"
+
+ox@0.16.4:
+  version "0.16.4"
+  resolved "https://registry.yarnpkg.com/ox/-/ox-0.16.4.tgz#d921c8fea5ae912a40cf7e07c792fd3f86263513"
+  integrity sha512-zqQ1ZM3uAe5oJwvkc14e+0++HU4gZwc2svTEqsHxVuBSlF9PQBVc6dIvukac0CaeB7SPaOwjDtmMAO5igq8gPw==
+  dependencies:
+    "@adraffy/ens-normalize" "^1.11.0"
+    "@noble/ciphers" "^1.3.0"
+    "@noble/curves" "1.9.1"
+    "@noble/hashes" "^1.8.0"
+    "@noble/post-quantum" "0.4.1"
     "@scure/bip32" "^1.7.0"
     "@scure/bip39" "^1.6.0"
     abitype "^1.2.3"
@@ -14732,10 +14760,10 @@ viem@^2.1.1:
     ox "0.14.45"
     ws "8.21.0"
 
-viem@^2.57.7:
-  version "2.57.7"
-  resolved "https://registry.yarnpkg.com/viem/-/viem-2.57.7.tgz#31c62217c90b937f7f8aa39cc3459d21811e5d8f"
-  integrity sha512-x3UqqrcQuESaRVK6a0BvNmoNP0SVhu913uxEAxYLJx1lNYnj6ylTntfUdakCUKjk1+T+63gkdwFGJQ2O5C/nRw==
+viem@^2.58.8:
+  version "2.58.13"
+  resolved "https://registry.yarnpkg.com/viem/-/viem-2.58.13.tgz#6c041edb215391361b9ff9f9af355f4ccfb3dbaa"
+  integrity sha512-EyAq2yJNBdXH7pi3kmpzwEq0cAScNbAj65YqAfF9/8YvckDroqVAaYJQw411mYIiMq37Eo6YMIE2PEW2M4iqHA==
   dependencies:
     "@noble/curves" "1.9.1"
     "@noble/hashes" "1.8.0"
@@ -14743,8 +14771,8 @@ viem@^2.57.7:
     "@scure/bip39" "1.6.0"
     abitype "1.2.3"
     isows "1.0.7"
-    ox "0.14.56"
-    ws "8.21.0"
+    ox "0.16.4"
+    ws "8.23.1"
 
 void-elements@3.1.0:
   version "3.1.0"
@@ -15158,6 +15186,11 @@ ws@8.21.0:
   resolved "https://registry.yarnpkg.com/ws/-/ws-8.21.0.tgz#012e413fc07429945121b0c153158c4343086951"
   integrity sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==
 
+ws@8.23.1:
+  version "8.23.1"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.1.tgz#7e32c1948f0a77872fa2fd0580970683986b5fdc"
+  integrity sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==
+
 ws@^7.5.1:
   version "7.5.10"
   resolved "https://registry.yarnpkg.com/ws/-/ws-7.5.10.tgz#58b5c20dc281633f6c19113f39b349bd8bd558d9"
@@ -15321,7 +15354,7 @@ zustand@5.0.0:
   resolved "https://registry.yarnpkg.com/zustand/-/zustand-5.0.0.tgz#71f8aaecf185592a3ba2743d7516607361899da9"
   integrity sha512-LE+VcmbartOPM+auOjCCLQOsQ05zUTp8RkgwRzefUk+2jISdMMFnxvyTjA4YNWr5ZGXYbVsEMZosttuxUBkojQ==
 
-zustand@5.1.0:
+zustand@5.1.0, zustand@^5.1.0:
   version "5.1.0"
   resolved "https://registry.yarnpkg.com/zustand/-/zustand-5.1.0.tgz#739f981fa5427f3d3704705726e9c821671b307f"
   integrity sha512-ciJZlP48M1PTQbVQq81CGVFxHTLpZNrFjKqwjtCU34AWuXTZT/jrF3p9+fI84Cf1eSCMLapxqBy/SNTfwOBuqA==
