@@ -2015,7 +2015,7 @@
   resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.2.tgz#9a6e2d05f4b6692e1801cd4fb176ad823930ed5e"
   integrity sha512-JiDShH45zKHWyGe4ZNVRrCjBz8Nh9TMmZG1kh4QTK8hCBTWBi8Da+i7s1fJw7/lYpM4ccepSNfqzZ/QvABBi5g==
 
-"@babel/runtime@^7.18.3", "@babel/runtime@^7.25.0", "@babel/runtime@^7.27.6", "@babel/runtime@^7.29.7":
+"@babel/runtime@^7.18.3", "@babel/runtime@^7.25.0", "@babel/runtime@^7.27.6":
   version "7.29.7"
   resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.7.tgz#12022450c45a4da6d8d8287b18a4ff2ddb23f768"
   integrity sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==
@@ -3689,27 +3689,39 @@
   dependencies:
     "@lifi/types" "^18.13.0"
 
+"@lifi/sdk@^4.13.0":
+  version "4.15.0"
+  resolved "https://registry.yarnpkg.com/@lifi/sdk/-/sdk-4.15.0.tgz#7fa2a462d14456abbb5c8b8764af265e80620637"
+  integrity sha512-0gKj1Ria4jW9dDtvIjQhZKaVI3+ln4OVz1HK7aEW76W2592pQUmZP6/SN6LdLXQRYYoUhgspma8CIPuGUGrYiw==
+  dependencies:
+    "@lifi/types" "^20.5.0"
+
 "@lifi/types@^18.13.0":
   version "18.13.0"
   resolved "https://registry.yarnpkg.com/@lifi/types/-/types-18.13.0.tgz#e8f4ec2e3fd0d4735de0ffae510f546e5a089aef"
   integrity sha512-WHZTVeN6/ijMnducCNcEeW6uirVtNW86CrB6JKZki7hBgI0rg106nSuD+yf1599q4i7igezppS02Z+M6W6BPAA==
 
-"@lifi/wallet-management@4.3.5":
-  version "4.3.5"
-  resolved "https://registry.yarnpkg.com/@lifi/wallet-management/-/wallet-management-4.3.5.tgz#c6691fede44276bc46d97ee923fa260ce7597581"
-  integrity sha512-xXNN9CYyo6Wjri+zkH+D6m4g/RSO5OoiTj/9ejJuizWxkL54U1cTTadTbB/7l04vualuogPVPa59wlfEA+9Yow==
+"@lifi/types@^20.5.0":
+  version "20.5.0"
+  resolved "https://registry.yarnpkg.com/@lifi/types/-/types-20.5.0.tgz#d590ebefe6b19af468212a2702c7678496387144"
+  integrity sha512-8KkzqZlLtH64F2ojljrfEQisyU7XdtBK2MbUsDUVdNIE1SCuN1EPDJxL2sPhadVroCTQq8KcnkBQikpDUp5K/A==
+
+"@lifi/wallet-management@4.3.6":
+  version "4.3.6"
+  resolved "https://registry.yarnpkg.com/@lifi/wallet-management/-/wallet-management-4.3.6.tgz#9a69aa9ef643fb5762e33af299cb6c711dc466f1"
+  integrity sha512-RXcOzWJfZjc14ik6t3xdyIgbtFUkuoiqnbSE53f+5Bj0IDXzC8p/kaRaMilrDkTrHS2BJfxxsOLOWrepMGgwrw==
   dependencies:
     "@emotion/react" "^11.14.0"
     "@emotion/styled" "^11.14.1"
-    "@lifi/sdk" "^4.12.1"
-    "@lifi/widget-provider" "4.6.2"
+    "@lifi/sdk" "^4.13.0"
+    "@lifi/widget-provider" "4.7.0"
     "@mui/icons-material" "^9.5.0"
     "@mui/material" "^9.5.0"
     "@mui/system" "^9.5.0"
     eventemitter3 "^5.0.4"
-    i18next "^26.5.2"
-    react-i18next "^17.1.0"
-    zustand "^5.0.15"
+    i18next "^27.1.5"
+    react-i18next "^18.0.2"
+    zustand "^5.1.0"
 
 "@lifi/widget-provider-ethereum@4.1.10":
   version "4.1.10"
@@ -3729,29 +3741,37 @@
     "@lifi/sdk" "^4.12.1"
     zustand "^5.0.15"
 
-"@lifi/widget@4.10.3":
-  version "4.10.3"
-  resolved "https://registry.yarnpkg.com/@lifi/widget/-/widget-4.10.3.tgz#581131a3ffa8ca487e18fa6e98cb0aa3d19b2fd8"
-  integrity sha512-OcdgwM975oUqWWUYO4VMn1GDetihiHBzTKJUzyGqTaC5kURbTC8MxJnOTutpTsBvstWXvDKl0yRKu6pOmMdnkw==
+"@lifi/widget-provider@4.7.0":
+  version "4.7.0"
+  resolved "https://registry.yarnpkg.com/@lifi/widget-provider/-/widget-provider-4.7.0.tgz#92fe82c4df9986b30d8599f9e190dc9aba989599"
+  integrity sha512-hztN+ZxI3MQPOAa7wO1WxjOjFu8Z6og+rnPkttM2GJkmBGp+y/sQSUZ4Pndu6lV2avCv3ETwqc2DmpMsHYYqIA==
+  dependencies:
+    "@lifi/sdk" "^4.13.0"
+    zustand "^5.1.0"
+
+"@lifi/widget@4.11.0":
+  version "4.11.0"
+  resolved "https://registry.yarnpkg.com/@lifi/widget/-/widget-4.11.0.tgz#35065951909770b0f924dd78864abdb9f27be894"
+  integrity sha512-8c7whGOBLbrtCu+R7u6Q/qSH6VJ3OgVFjpbxnmMk3qH5N1fVccZ6ifAM0FBN45Hzpc9cQ3AH/rHYBIkEjj9WXg==
   dependencies:
     "@emotion/react" "^11.14.0"
     "@emotion/styled" "^11.14.1"
-    "@lifi/sdk" "^4.12.1"
-    "@lifi/wallet-management" "4.3.5"
-    "@lifi/widget-provider" "4.6.2"
+    "@lifi/sdk" "^4.13.0"
+    "@lifi/wallet-management" "4.3.6"
+    "@lifi/widget-provider" "4.7.0"
     "@mui/icons-material" "^9.5.0"
     "@mui/material" "^9.5.0"
     "@mui/system" "^9.5.0"
-    "@tanstack/react-router" "^1.170.45"
-    "@tanstack/react-virtual" "^3.14.21"
+    "@tanstack/react-router" "^1.170.46"
+    "@tanstack/react-virtual" "^3.14.26"
     eventemitter3 "^5.0.4"
-    i18next "^26.5.2"
+    i18next "^27.1.5"
     microdiff "^1.6.0"
-    motion "^14.4.0"
-    react-i18next "^17.1.0"
+    motion "^14.14.0"
+    react-i18next "^18.0.2"
     react-intersection-observer "^11.0.1"
     react-transition-group "^4.4.5"
-    zustand "^5.0.15"
+    zustand "^5.1.0"
 
 "@lit-labs/ssr-dom-shim@^1.5.0":
   version "1.5.1"
@@ -6217,14 +6237,14 @@
   dependencies:
     "@tanstack/query-core" "5.108.7"
 
-"@tanstack/react-router@^1.170.45":
-  version "1.170.45"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-router/-/react-router-1.170.45.tgz#8111a3dc3aa78fa0f37f7a9346ed54ca40756f43"
-  integrity sha512-6tuiIAFb82zsk/YxveJRyGjbsm6kIfgUuoH7qCp2R2aSHveW6W0t/6j+Sn4m1iIlA2lLU4cvooqks08/YMOThw==
+"@tanstack/react-router@^1.170.46":
+  version "1.171.0"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-router/-/react-router-1.171.0.tgz#35b9bf0e6333e525888c019f2ff49701f1cba547"
+  integrity sha512-CkJnK1pIOis7IPka5CL5YwaLTQTf5Tcgw1yJq0xUBNIOrd2zLY9G/SV8X72yQmuT8MzhensCroGPxDyKTjkc8g==
   dependencies:
     "@tanstack/history" "1.162.5"
     "@tanstack/react-store" "^0.11.2"
-    "@tanstack/router-core" "1.171.38"
+    "@tanstack/router-core" "1.172.0"
     isbot "^5.1.22"
 
 "@tanstack/react-store@^0.11.2":
@@ -6235,7 +6255,7 @@
     "@tanstack/store" "0.11.2"
     use-sync-external-store "^1.6.0"
 
-"@tanstack/react-virtual@3.14.34":
+"@tanstack/react-virtual@3.14.34", "@tanstack/react-virtual@^3.14.26":
   version "3.14.34"
   resolved "https://registry.yarnpkg.com/@tanstack/react-virtual/-/react-virtual-3.14.34.tgz#dd580cde16aa45db936aa0ccec3aa6e52d727a63"
   integrity sha512-RxK8QJ84ZEiJvsH0Mcxkd2QvTDKkUpVxzlYj3cLm9pzjnkdKx79467YytZcNzA7hns6mjMuSHKsoMweQ0SNusA==
@@ -6249,17 +6269,10 @@
   dependencies:
     "@tanstack/virtual-core" "3.13.23"
 
-"@tanstack/react-virtual@^3.14.21":
-  version "3.14.21"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-virtual/-/react-virtual-3.14.21.tgz#b58905399d8f057608ade70bf56dc4ee98a79dc6"
-  integrity sha512-wWE/ZJDNNDp18JHWy7n5PQooqerHePVkEEu6Op0twKQ2InF9DPhYMQptQY0syDEviMd3/r8D0OUvKJibDGm9HQ==
-  dependencies:
-    "@tanstack/virtual-core" "3.19.6"
-
-"@tanstack/router-core@1.171.38":
-  version "1.171.38"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-core/-/router-core-1.171.38.tgz#37d90d8be445b5d02593fd782c0b51e95237b55b"
-  integrity sha512-XRZVxiO6BIexICmEo3XfPmpoyyLhbjgaMJsONz4gIf5oYys0UiaG1BJGRyj9x8QZPDZcBhvAMuTYN70wSxV0gA==
+"@tanstack/router-core@1.172.0":
+  version "1.172.0"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-core/-/router-core-1.172.0.tgz#617f41e972c27c6ef223319cceffb9e66863d76d"
+  integrity sha512-FtYbpkQYB3EK2TMe2gu/4vz5FM1YCSWmLj8f41+sx6I3RGk/KelZ2ZfmXrTtqkRvz5GG+/gQerAMe2CdzAD0Cg==
   dependencies:
     "@tanstack/history" "1.162.5"
     cookie-es "^3.0.0"
@@ -6275,11 +6288,6 @@
   version "3.13.23"
   resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.13.23.tgz#72bcaad8bbf6bd86e0d02776dc7dc968d0aba07b"
   integrity sha512-zSz2Z2HNyLjCplANTDyl3BcdQJc2k1+yyFoKhNRmCr7V7dY8o8q5m8uFTI1/Pg1kL+Hgrz6u3Xo6eFUB7l66cg==
-
-"@tanstack/virtual-core@3.19.6":
-  version "3.19.6"
-  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.19.6.tgz#1a185556d5cd3f65a6db3c5a372feb4fde7cbafc"
-  integrity sha512-CsTW892z23gy7IyxYTTorVu1uZWB+0N349rSMgKz4rFLPpLza7F7TpcCKeI5iUAwYQCt8QUlOU67J+KXCxtpGw==
 
 "@tanstack/virtual-core@3.20.0":
   version "3.20.0"
@@ -10215,13 +10223,13 @@ fraction.js@^5.3.4:
   resolved "https://registry.yarnpkg.com/fraction.js/-/fraction.js-5.3.4.tgz#8c0fcc6a9908262df4ed197427bdeef563e0699a"
   integrity sha512-1X1NTtiJphryn/uLQz3whtY6jK3fTqoE3ohKs0tT+Ujr1W59oopxmoEh7Lu5p6vBaPbgoM0bzveAW4Qi5RyWDQ==
 
-framer-motion@14.4.0:
-  version "14.4.0"
-  resolved "https://registry.yarnpkg.com/framer-motion/-/framer-motion-14.4.0.tgz#c152c9e061a4efb91b730da3f51935ae28365e40"
-  integrity sha512-HtO1fxord2rnXYRyr1laG4uY7+OtgwDc9Szcg1wlMq/LF7BO3/S7a+KEo691U7pSi+i0ueRuRqaD1UaLEmZHuQ==
+framer-motion@14.14.0:
+  version "14.14.0"
+  resolved "https://registry.yarnpkg.com/framer-motion/-/framer-motion-14.14.0.tgz#55381f98586801ecb427f913fc8942d8086e66cb"
+  integrity sha512-fidRX0VzkZdA9OovFiBSzJtt9/jLcJpna78Z+KCqQQZIWoIpN3tOhEXAhhAw/FObUUh+o3Y18yx1F4BP0mVJ8Q==
   dependencies:
-    motion-dom "14.4.0"
-    motion-utils "14.1.1"
+    motion-dom "14.14.0"
+    motion-utils "14.7.0"
     tslib "^2.4.0"
 
 framer-motion@15.0.2:
@@ -10670,10 +10678,10 @@ i18next@25.6.2:
   dependencies:
     "@babel/runtime" "^7.27.6"
 
-i18next@^26.5.2:
-  version "26.5.3"
-  resolved "https://registry.yarnpkg.com/i18next/-/i18next-26.5.3.tgz#d30440484d50f0c1f8bae887b3b6b05f8f6bf7cc"
-  integrity sha512-6pRwOwJ6lBCBB66fqNZaSoUmvsALHMord7FL6GsDhubT1CrPabTMEJIqddm0nn2YEbKofdI/3VAtGrQPuztY1Q==
+i18next@^27.1.5:
+  version "27.2.12"
+  resolved "https://registry.yarnpkg.com/i18next/-/i18next-27.2.12.tgz#fa8dd010c6e4a92a6254de1f316d77694a354683"
+  integrity sha512-4jpNA4vesbGXIvhT4Y6DjdjhrqLFGIzFdFbg5KiOtkFk33dHRcllrfb5bJHLSK2ZSOFIhfqAYZtBZJ2MaEQrnw==
 
 iceberg-js@^0.8.1:
   version "0.8.1"
@@ -11783,12 +11791,12 @@ moment@^2.29.4:
   resolved "https://registry.yarnpkg.com/moment/-/moment-2.30.1.tgz#f8c91c07b7a786e30c59926df530b4eac96974ae"
   integrity sha512-uEmtNhbDOrWPFS+hdjFCBfy9f2YoyzRpwcl+DqpC6taX21FzsTLQVbMV/W7PzNSX6x/bhC1zA3c2UQ5NzH6how==
 
-motion-dom@14.4.0:
-  version "14.4.0"
-  resolved "https://registry.yarnpkg.com/motion-dom/-/motion-dom-14.4.0.tgz#847fc4eb997dd27e3bfa96bd490f8b585cebd042"
-  integrity sha512-1q8RyHSdr5COpzrv3JgJ9XRjOO88ZN9CwflpkGgyO/SR/SNRP/dD6EU8SEo092kcKY34IzHC5diJPKrQRMA8lQ==
+motion-dom@14.14.0:
+  version "14.14.0"
+  resolved "https://registry.yarnpkg.com/motion-dom/-/motion-dom-14.14.0.tgz#2532a2dc577a7801175c0bee8eeb1888b60b9153"
+  integrity sha512-IAxcKhYkuQA2W0Tlx1AvVgImfqEoF3/t3IovbPQJlYkefmGsmrXjn967lMII5VmFmLpQEab4+ZkHo/ijJ4Esig==
   dependencies:
-    motion-utils "14.1.1"
+    motion-utils "14.7.0"
 
 motion-dom@15.0.2:
   version "15.0.2"
@@ -11845,10 +11853,10 @@ motion-plus@1.5.1:
     motion-plus-dom "^1.5.1"
     motion-plus-react "^1.5.1"
 
-motion-utils@14.1.1:
-  version "14.1.1"
-  resolved "https://registry.yarnpkg.com/motion-utils/-/motion-utils-14.1.1.tgz#aa34a30a91da308178b60e98fbf3d06590773470"
-  integrity sha512-3VvN5Uvf8B6qG+OfOui6Nht5EWp+vLuU3IqcAj7ItZGKqtmTjCebl5sGZF7/08gEHRnEl1AP/fIwbcEyVrcQGQ==
+motion-utils@14.7.0:
+  version "14.7.0"
+  resolved "https://registry.yarnpkg.com/motion-utils/-/motion-utils-14.7.0.tgz#8577b2fb176dcb2496812a8b314ba80b7d834c84"
+  integrity sha512-woO0/Nb7ys75f94fjvQi/6leiHGvZUYkeHUPEZ3vxsV+9OpEVhkxp01x8MlRwX0zt31EqgXsKDAoBoJLC148Tw==
 
 motion-utils@15.0.0:
   version "15.0.0"
@@ -11893,12 +11901,12 @@ motion@^12.19.0, motion@^12.23.24:
     framer-motion "^12.38.0"
     tslib "^2.4.0"
 
-motion@^14.4.0:
-  version "14.4.0"
-  resolved "https://registry.yarnpkg.com/motion/-/motion-14.4.0.tgz#d6dbcb89e4f74f1da2dcdb14543ea9aba6c603f8"
-  integrity sha512-JJTIdeNjtF2zi/py0ndRKxQF+8z2pcDUgJYXul7zqbhMvyTLRsPFR9ifE/j4cFCpCMlehQVJkTwd7BZFiPKgQg==
+motion@^14.14.0:
+  version "14.14.0"
+  resolved "https://registry.yarnpkg.com/motion/-/motion-14.14.0.tgz#956e0f88ec0a1e62eb6e21b5564dfa837c168196"
+  integrity sha512-a306U6sV5VKq1abtzKiinB+UQjiY88jrsvQzWORP3WPv/DFANyoYVlPbdnmJPMEbusyPXB4GyQJVANaq/pSIYQ==
   dependencies:
-    framer-motion "14.4.0"
+    framer-motion "14.14.0"
     tslib "^2.4.0"
 
 mri@1.2.0:
@@ -13012,14 +13020,12 @@ react-i18next@16.3.3:
     html-parse-stringify "^3.0.1"
     use-sync-external-store "^1.6.0"
 
-react-i18next@^17.1.0:
-  version "17.1.0"
-  resolved "https://registry.yarnpkg.com/react-i18next/-/react-i18next-17.1.0.tgz#e39d8d7e7ab830489d0db2e5d0f561fdf061f6e6"
-  integrity sha512-4VouOnTDyvhvqXx6WZ+s3/cgSiaLutILdYkO3P1Ms+4qcKR7At+JP4Vi7IeHkVLyVV+DmN1l23Pn73UcwSGGPA==
+react-i18next@^18.0.2:
+  version "18.0.3"
+  resolved "https://registry.yarnpkg.com/react-i18next/-/react-i18next-18.0.3.tgz#1d85c7a09454f2163acad1bc830d14801f9c500a"
+  integrity sha512-S84rtVuaKuiRtoCOspbGEaDlFjka+KvK/A5YCOr4LQ41XF3iJOrJ5rqQTD/jJHFVUf6X1i4ZMN5PGGgpz8NN6g==
   dependencies:
-    "@babel/runtime" "^7.29.7"
     html-parse-stringify "^4.0.1"
-    use-sync-external-store "^1.6.0"
 
 react-infinite-scroll-hook@6.0.1:
   version "6.0.1"
@@ -15434,7 +15440,7 @@ zustand@5.0.0:
   resolved "https://registry.yarnpkg.com/zustand/-/zustand-5.0.0.tgz#71f8aaecf185592a3ba2743d7516607361899da9"
   integrity sha512-LE+VcmbartOPM+auOjCCLQOsQ05zUTp8RkgwRzefUk+2jISdMMFnxvyTjA4YNWr5ZGXYbVsEMZosttuxUBkojQ==
 
-zustand@5.1.0:
+zustand@5.1.0, zustand@^5.1.0:
   version "5.1.0"
   resolved "https://registry.yarnpkg.com/zustand/-/zustand-5.1.0.tgz#739f981fa5427f3d3704705726e9c821671b307f"
   integrity sha512-ciJZlP48M1PTQbVQq81CGVFxHTLpZNrFjKqwjtCU34AWuXTZT/jrF3p9+fI84Cf1eSCMLapxqBy/SNTfwOBuqA==
