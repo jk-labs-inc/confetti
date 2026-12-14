@@ -41,6 +41,7 @@ export const useNextPriceUpdate = (): NextPriceUpdate => {
     chainId: contestConfig.chainId,
     costToVote: BigInt(startPrice),
     totalVotingMinutes,
+    updateIntervalSeconds: priceCurveUpdateInterval,
     priceCurveType,
     votingTimeLeft,
   });
