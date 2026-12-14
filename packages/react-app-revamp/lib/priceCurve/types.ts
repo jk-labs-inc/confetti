@@ -23,5 +23,5 @@ export interface GeneratePricePointsParams {
   multiple: number;
   startTime: Date;
   endTime: Date;
-  updateIntervalSeconds?: number;
+  updateIntervalSeconds: number;
 }

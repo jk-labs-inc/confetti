@@ -34,24 +34,24 @@ export const calculateEndPrice = (startPrice: number, multiple: number, x: numbe
   return BigInt(Math.round(endPrice));
 };
 
-// Exp curve has constant per-minute rate, so this is computed once per contest.
-export const calculateStaticMinuteToMinutePercentage = (
+// Exp curve has a constant per-step rate, so this is computed once per contest.
+export const calculateStaticStepPercentage = (
   costToVote: number,
   multiple: number,
-  totalMinutes: number,
+  totalSteps: number,
 ): { percentageIncrease: number; isBelowThreshold: boolean } => {
   if (costToVote <= 0) {
     throw new Error("Cost to vote must be greater than 0");
   }
 
-  if (totalMinutes <= 0) {
-    throw new Error("Total minutes must be greater than 0");
+  if (totalSteps <= 0) {
+    throw new Error("Total steps must be greater than 0");
   }
 
-  const priceAtMinuteN = costToVote * Math.pow(2, multiple * (1 / totalMinutes) * 100);
-  const priceAtMinuteNPlus1 = costToVote * Math.pow(2, multiple * (2 / totalMinutes) * 100);
+  const priceAtStepN = costToVote * Math.pow(2, multiple * (1 / totalSteps) * 100);
+  const priceAtStepNPlus1 = costToVote * Math.pow(2, multiple * (2 / totalSteps) * 100);
 
-  const percentageIncrease = ((priceAtMinuteNPlus1 - priceAtMinuteN) / priceAtMinuteN) * 100;
+  const percentageIncrease = ((priceAtStepNPlus1 - priceAtStepN) / priceAtStepN) * 100;
   const isBelowThreshold = percentageIncrease < PERCENTAGE_INCREASE_THRESHOLD;
   const percentageIncreaseRounded = Math.floor(percentageIncrease * 10) / 10;
 
@@ -65,7 +65,7 @@ const generatePoints = (
   params: GeneratePricePointsParams,
   priceAtPercent: (percentThrough: number) => number,
 ): PricePoint[] => {
-  const { startPrice, startTime, endTime, updateIntervalSeconds = 60 } = params;
+  const { startPrice, startTime, endTime, updateIntervalSeconds } = params;
 
   if (startPrice <= 0) {
     throw new Error("Start price must be greater than 0");
@@ -143,22 +143,22 @@ export const generateLogarithmicPricePoints = (params: GeneratePricePointsParams
 export const calculateDynamicLogPercentage = (
   costToVote: number,
   multiple: number,
-  totalMinutes: number,
-  elapsedMinutes: number,
+  totalSteps: number,
+  elapsedSteps: number,
 ): { percentageIncrease: number; isBelowThreshold: boolean } => {
   if (costToVote <= 0) {
     throw new Error("Cost to vote must be greater than 0");
   }
 
-  if (totalMinutes <= 0) {
-    throw new Error("Total minutes must be greater than 0");
+  if (totalSteps <= 0) {
+    throw new Error("Total steps must be greater than 0");
   }
 
   const cInEth = costToVote / 1e18;
 
-  const clampedElapsed = Math.max(0, Math.min(elapsedMinutes, totalMinutes - 1));
-  const percentNow = (clampedElapsed / totalMinutes) * 100;
-  const percentNext = ((clampedElapsed + 1) / totalMinutes) * 100;
+  const clampedElapsed = Math.max(0, Math.min(elapsedSteps, totalSteps - 1));
+  const percentNow = (clampedElapsed / totalSteps) * 100;
+  const percentNext = ((clampedElapsed + 1) / totalSteps) * 100;
 
   const priceNow = Math.log10(multiple * percentNow + 1) + cInEth;
   const priceNext = Math.log10(multiple * percentNext + 1) + cInEth;

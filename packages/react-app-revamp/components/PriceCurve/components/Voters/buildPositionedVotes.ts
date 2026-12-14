@@ -43,7 +43,7 @@ export function buildPositionedVotes(
       curvePrice = data[i].pv;
     }
 
-    const totalCost = vote.amountSent != null ? vote.amountSent : curvePrice * vote.voteAmount;
+    const totalCost = vote.amountSent != null ? vote.amountSent : data[i].pv * vote.voteAmount;
 
     return { ...vote, x, y: yScale(curvePrice), totalCost };
   });
