@@ -9,7 +9,7 @@ interface UsePriceCurvePointsParams {
   // Timestamps in ms — taking primitives keeps the memo stable without forcing callers to memoize Dates.
   startTimeMs: number;
   endTimeMs: number;
-  updateIntervalSeconds?: number;
+  updateIntervalSeconds: number;
   priceCurveType?: PriceCurveType;
   enabled?: boolean;
 }
@@ -25,7 +25,7 @@ const usePriceCurvePoints = ({
   multiple,
   startTimeMs,
   endTimeMs,
-  updateIntervalSeconds = 60,
+  updateIntervalSeconds,
   priceCurveType = PriceCurveType.Exponential,
   enabled = true,
 }: UsePriceCurvePointsParams): PriceCurvePointsResult => {

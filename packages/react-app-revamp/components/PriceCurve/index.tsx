@@ -27,6 +27,11 @@ import { ChartDataPoint, ChartPadding } from "./types";
 import { curveMonotoneX } from "@visx/curve";
 import { Group } from "@visx/group";
 import { LinePath } from "@visx/shape";
+import {
+  formatPriceUpdateInterval,
+  formatTimeToPriceUpdate,
+  hasUpcomingPriceUpdate,
+} from "lib/priceCurve/updateTiming";
 import { FC, useMemo, useRef } from "react";
 
 interface PriceCurveProps {
@@ -73,6 +78,7 @@ const PriceCurve: FC<PriceCurveProps> = ({
   percentageIncrease,
   isBelowThreshold,
   secondsUntilNextUpdate,
+  votingTimeLeft,
   contestPhase,
   startPriceValue,
   endPriceValue,
@@ -131,11 +137,14 @@ const PriceCurve: FC<PriceCurveProps> = ({
   const headerPrice = isDuring ? formatPriceForHeader(currentPrice) : priceRangeText;
   const tenseVerb = contestPhase === "after" ? "increased" : "increases";
   const isLogarithmic = priceCurveType === PriceCurveType.Logarithmic;
+  const increaseText = `${tenseVerb} ${isBelowThreshold ? "" : `${percentageIncrease}% `}`;
   const intervalText = isDuring
-    ? `${tenseVerb} ${isBelowThreshold ? "" : `${percentageIncrease}% `}in ${secondsUntilNextUpdate} seconds`
+    ? hasUpcomingPriceUpdate({ votingTimeLeft, updateIntervalSeconds })
+      ? `${increaseText}in ${formatTimeToPriceUpdate(secondsUntilNextUpdate, "seconds")}`
+      : ""
     : isLogarithmic
       ? ""
-      : `${tenseVerb} ${isBelowThreshold ? "" : `${percentageIncrease}% `}every ${updateIntervalSeconds} seconds`;
+      : `${increaseText}every ${formatPriceUpdateInterval(updateIntervalSeconds, "seconds")}`;
 
   return (
     <div
