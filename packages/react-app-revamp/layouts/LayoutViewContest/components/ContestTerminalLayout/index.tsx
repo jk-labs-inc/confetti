@@ -2,6 +2,7 @@ import ActivityTicker from "@components/_pages/Contest/ActivityTicker";
 import MarketRail from "@components/_pages/Contest/MarketRail";
 import VotingSidebar from "@components/_pages/Contest/VotingSidebar";
 import { VotingWidgetLayout } from "@components/Voting/types";
+import { ContestStatus, useContestStatusStore } from "@hooks/useContestStatus/store";
 import { useProposalStore } from "@hooks/useProposal/store";
 import { FC } from "react";
 import ContestEntriesColumn from "../ContestEntriesColumn";
@@ -20,6 +21,7 @@ const TWO_COLUMN_GRID = "grid-cols-[minmax(0,9fr)_minmax(0,31fr)] 4xl:grid-cols-
 
 const ContestTerminalLayout: FC<ContestTerminalLayoutProps> = ({ showVoteRail }) => {
   const hasFewEntries = useProposalStore(state => state.submissionsCount) <= FEW_ENTRIES_MAX_COUNT;
+  const isVotingOpen = useContestStatusStore(state => state.contestStatus) === ContestStatus.VotingOpen;
   const threeColumnGrid = hasFewEntries ? FEW_ENTRIES_THREE_COLUMN_GRID : THREE_COLUMN_GRID;
 
   return (
@@ -30,7 +32,7 @@ const ContestTerminalLayout: FC<ContestTerminalLayoutProps> = ({ showVoteRail })
     >
       <MarketRail />
       <div className="flex min-h-0 min-w-0 flex-col">
-        <ContestEntriesColumn scrollMode="viewport" header={<ActivityTicker />} />
+        <ContestEntriesColumn scrollMode="viewport" header={isVotingOpen ? <ActivityTicker /> : undefined} />
       </div>
       {showVoteRail && (
         <aside className={`min-h-0 ${VOTE_RAIL_SCROLL_CLASS_NAME}`}>

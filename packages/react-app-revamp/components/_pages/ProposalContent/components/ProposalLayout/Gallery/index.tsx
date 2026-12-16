@@ -10,7 +10,20 @@ import ProposalContentVotePrimary from "../../Buttons/Vote/Primary";
 import ImageWithFallback from "../../ImageWithFallback";
 import ProposalLayoutGalleryRankOrPlaceholder from "./components/RankOrPlaceholder";
 import { useGalleryTileShape } from "./ImageShape/useGalleryTileShape";
-import { ENTRY_CARD_FRAME_CLASS_NAME, entryCardFrameStyle } from "../entryCardFrame";
+import {
+  ENTRY_CARD_DEFAULT_MAX_HEIGHT,
+  ENTRY_CARD_FIT_HEIGHT_VAR,
+  ENTRY_CARD_FRAME_CLASS_NAME,
+  entryCardFrameStyle,
+} from "../entryCardFrame";
+
+const FRAME_CHROME_PX = 18;
+const FRAME_MAX_HEIGHT = `var(${ENTRY_CARD_FIT_HEIGHT_VAR}, ${ENTRY_CARD_DEFAULT_MAX_HEIGHT})`;
+
+const fitImageWidthStyle = (heightRatio: number | undefined): React.CSSProperties | undefined =>
+  heightRatio
+    ? { maxWidth: `calc((var(${ENTRY_CARD_FIT_HEIGHT_VAR}) - ${FRAME_CHROME_PX}px) / ${heightRatio})` }
+    : undefined;
 
 const galleryOverlayTextStyle: React.CSSProperties = {
   color: "#E5E5E5",
@@ -50,7 +63,7 @@ const ProposalLayoutGallery: FC<ProposalLayoutGalleryProps> = ({
 }) => {
   const [imgUrl, setImgUrl] = useState<string>("");
   const [imgTitle, setImgTitle] = useState<string>("");
-  const { onImageLoad, cropHeightRatio } = useGalleryTileShape(imgUrl);
+  const { onImageLoad, cropHeightRatio, displayHeightRatio } = useGalleryTileShape(imgUrl);
   const isVotingNotOpenYet = contestStatus !== ContestStatus.VotingOpen && contestStatus !== ContestStatus.VotingClosed;
 
   const updateImgUrl = () => {
@@ -87,10 +100,13 @@ const ProposalLayoutGallery: FC<ProposalLayoutGalleryProps> = ({
 
   return (
     <div
-      className={`flex flex-col gap-2 p-1.5 wide:p-2 w-full max-h-[70vh] ${ENTRY_CARD_FRAME_CLASS_NAME}`}
-      style={entryCardFrameStyle(highlightColor)}
+      className={`flex flex-col gap-2 p-1.5 wide:p-2 w-full ${ENTRY_CARD_FRAME_CLASS_NAME}`}
+      style={{ maxHeight: FRAME_MAX_HEIGHT, ...entryCardFrameStyle(highlightColor) }}
     >
-      <div className="rounded-[12px] wide:rounded-2xl overflow-hidden relative">
+      <div
+        className="rounded-[12px] wide:rounded-2xl overflow-hidden relative w-full mx-auto"
+        style={fitImageWidthStyle(displayHeightRatio)}
+      >
         <ImageWithFallback
           fullSrc={imgUrl}
           alt="entry image"
