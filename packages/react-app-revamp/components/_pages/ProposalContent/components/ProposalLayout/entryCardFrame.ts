@@ -7,3 +7,6 @@ export const ENTRY_CARD_FRAME_CLASS_NAME =
 
 export const entryCardFrameStyle = (highlightColor?: string): CSSProperties | undefined =>
   highlightColor ? { borderColor: highlightColor, boxShadow: `0 0 0 1px ${highlightColor}` } : undefined;
+
+export const ENTRY_CARD_FIT_HEIGHT_VAR = "--entry-card-fit-height";
+export const ENTRY_CARD_DEFAULT_MAX_HEIGHT = "70vh";

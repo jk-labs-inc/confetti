@@ -2,7 +2,7 @@ import ContestName from "@components/_pages/Contest/components/ContestName";
 import ContestNotifyButton from "@components/_pages/Contest/components/ContestNotifyButton";
 import ContestShareButton from "@components/_pages/Contest/components/ContestShareButton";
 import { useContestStore } from "@hooks/useContest/store";
-import { ContestLayoutBand, useContestLayoutBand } from "@hooks/useContestLayoutBand";
+import { ContestLayoutBand, useContestLayoutBand, useIsShortContestViewport } from "@hooks/useContestLayoutBand";
 import { FC } from "react";
 import { useShallow } from "zustand/shallow";
 import { useDescriptionDisclosure } from "../../hooks/useDescriptionDisclosure";
@@ -44,6 +44,7 @@ const DesktopHeader: FC<DesktopHeaderProps> = ({
   const description = useDescriptionDisclosure(showDescriptionToggle, contestPrompt);
   const rowLayout = isWideLayout ? "inline" : "wrapping";
   const isTerminalBand = useContestLayoutBand() === ContestLayoutBand.Terminal;
+  const isShortViewport = useIsShortContestViewport();
 
   return (
     <div className="animate-fade-in relative z-20 shrink-0 flex flex-col">
@@ -78,7 +79,7 @@ const DesktopHeader: FC<DesktopHeaderProps> = ({
         />
         {showHeadlineStats && (
           <HeadlineStickers
-            stickerSize={isWideLayout && isTerminalBand ? "hero" : "headline"}
+            stickerSize={isWideLayout && isTerminalBand && !isShortViewport ? "hero" : "headline"}
             className={rowLayout === "inline" ? "ml-auto self-center" : "self-center"}
           />
         )}
