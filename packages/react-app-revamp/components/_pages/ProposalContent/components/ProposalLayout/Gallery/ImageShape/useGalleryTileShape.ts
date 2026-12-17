@@ -23,6 +23,7 @@ export const useGalleryTileShape = (src: string) => {
   );
 
   const cropHeightRatio = shape?.isMixed && heightRatio !== null ? clampHeightRatio(heightRatio) : undefined;
+  const displayHeightRatio = cropHeightRatio ?? heightRatio ?? undefined;
 
-  return { onImageLoad, cropHeightRatio };
+  return { onImageLoad, cropHeightRatio, displayHeightRatio };
 };

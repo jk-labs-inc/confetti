@@ -13,6 +13,7 @@ import {
   CONTEST_ULTRAWIDE_WIDTH_CLASS_NAME,
   ContestLayoutBand,
   useContestLayoutBand,
+  useIsShortContestViewport,
 } from "@hooks/useContestLayoutBand";
 import useContestEntryType from "@hooks/useContestEntryType";
 import { ContestStateEnum, useContestStateStore } from "@hooks/useContestState/store";
@@ -32,7 +33,8 @@ import { useIsPreVotePhone } from "./hooks/useIsPreVotePhone";
 import { useIsPreVoteSplit } from "./hooks/useIsPreVoteSplit";
 import { useLayoutViewContest } from "./hooks/useLayoutViewContest";
 
-const BAND_ROOT_CLASS_NAME = `flex flex-col grow min-h-0 mx-auto w-full px-6 pt-6 md:px-8 md:pt-8 lg:pt-10 lg:px-0 lg:w-[calc(100%-2rem)] lg:max-w-[1272px] wide:max-w-[1352px] ${CONTEST_ULTRAWIDE_WIDTH_CLASS_NAME}`;
+const BAND_ROOT_TOP_PADDING_CLASS_NAME = { regular: "lg:pt-10", short: "lg:pt-4" };
+const BAND_ROOT_CLASS_NAME = `flex flex-col grow min-h-0 mx-auto w-full px-6 pt-6 md:px-8 md:pt-8 lg:px-0 lg:w-[calc(100%-2rem)] lg:max-w-[1272px] wide:max-w-[1352px] ${CONTEST_ULTRAWIDE_WIDTH_CLASS_NAME}`;
 const LEGACY_ROOT_CLASS_NAME =
   "flex flex-col w-full px-6 pt-6 md:px-12 md:pt-8 lg:pt-10 md:pb-20 lg:w-[760px] lg:px-0 mx-auto";
 const PRE_VOTE_SPLIT_ROOT_CLASS_NAME =
@@ -76,6 +78,7 @@ const LayoutViewContest = () => {
   const showMarketRail = !isCanceled && (isVotingOpen || (isVotingClosed && contestHasVotes));
 
   const isTerminal = useContestLayoutBand() === ContestLayoutBand.Terminal;
+  const isShortViewport = useIsShortContestViewport();
   const hasNoEntries = useHasNoEntries();
   const { ref: rootRef, height: boundHeight } = useViewportBoundHeight(
     showMarketRail && !hasNoEntries && tab === Tab.Contest && isTerminal,
@@ -94,7 +97,7 @@ const LayoutViewContest = () => {
   const isPreVoteSplit = useIsPreVoteSplit() && !showMarketRail && !needsRewardsDeploy;
   const isPreVotePhone = useIsPreVotePhone() && !showMarketRail && !needsRewardsDeploy;
   const rootClassName = showMarketRail
-    ? BAND_ROOT_CLASS_NAME
+    ? `${BAND_ROOT_CLASS_NAME} ${BAND_ROOT_TOP_PADDING_CLASS_NAME[isShortViewport ? "short" : "regular"]}`
     : isPreVoteSplit
       ? PRE_VOTE_SPLIT_ROOT_CLASS_NAME
       : LEGACY_ROOT_CLASS_NAME;
