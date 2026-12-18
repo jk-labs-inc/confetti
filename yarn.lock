@@ -4124,10 +4124,10 @@
   resolved "https://registry.yarnpkg.com/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-15.5.31.tgz#8e6656af3774751d1fb65a8be12bbb98af2dfdca"
   integrity sha512-v9NrsZ8TP9a+KlX1NyluTzU6e5AjEfo0X0iYyIYvI84hCAalY6GZNSrfEtJetapTha+dyH2iWq2X9Z3NurdIJQ==
 
-"@next/third-parties@16.5.2":
-  version "16.5.2"
-  resolved "https://registry.yarnpkg.com/@next/third-parties/-/third-parties-16.5.2.tgz#615cf332fc40e76e22a1acc03bf123290eb4c059"
-  integrity sha512-XKG9HkO2Muo2b6y9yxn2PMSfhHSUaR3wowQ0FsomrUJ6Snt5RFbMD/QAZolGxV5oj7MCpIOG+g6AdpY6gW8xgw==
+"@next/third-parties@16.5.3":
+  version "16.5.3"
+  resolved "https://registry.yarnpkg.com/@next/third-parties/-/third-parties-16.5.3.tgz#fbe28b9ed25311d7213d5641f3d6096a2f5eabc9"
+  integrity sha512-GeTvc33CiYar2VOgrwI90nYYIXvJUbv0PGwLP2FThDqQ9lFX6GB1b64XrSjpYEp/1w9YSfGtJrGn7dHNsQn7MA==
   dependencies:
     third-party-capital "1.0.20"
 
