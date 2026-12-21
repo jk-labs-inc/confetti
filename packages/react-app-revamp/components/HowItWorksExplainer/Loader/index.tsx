@@ -2,6 +2,7 @@
 
 import { useHowItWorksStore } from "@components/HowItWorksExplainer/store";
 import { useSignedOutOpenSpots } from "@hooks/useXClaim/useSignedOutOpenSpots";
+import { preloadHowItWorksImages } from "lib/howItWorks/images";
 import { readHowItWorksSeen, rememberHowItWorksSeen } from "lib/howItWorks/seen";
 import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
@@ -16,6 +17,7 @@ const CLAIM_STEP_MAX_WAIT_MS = 2500;
 
 export const preloadHowItWorks = () => {
   void loadHowItWorksFrame();
+  preloadHowItWorksImages();
 };
 
 const HowItWorksLoader = () => {
@@ -38,7 +40,9 @@ const HowItWorksLoader = () => {
   }, []);
 
   useEffect(() => {
-    if (openCount > 0) rememberHowItWorksSeen();
+    if (openCount === 0) return;
+    preloadHowItWorks();
+    rememberHowItWorksSeen();
   }, [openCount]);
 
   useEffect(() => {
