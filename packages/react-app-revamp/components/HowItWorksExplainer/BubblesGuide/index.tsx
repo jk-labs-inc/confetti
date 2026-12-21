@@ -3,19 +3,12 @@ import { STEP_SLIDE_DURATION_S } from "@components/HowItWorksExplainer/engine";
 import StepCopy from "@components/HowItWorksExplainer/StepCopy";
 import { motion, useReducedMotion } from "motion/react";
 import { FC } from "react";
-import type { BubblesPose, HowItWorksStep } from "lib/howItWorks/types";
+import { BUBBLES_POSE_SRC } from "lib/howItWorks/images";
+import type { HowItWorksStep } from "lib/howItWorks/types";
 
 interface BubblesGuideProps {
   step: HowItWorksStep;
 }
-
-const POSE_SRC: Record<BubblesPose, string> = {
-  ballot: "/landing/bubbles-ballot.png",
-  money: "/landing/bubbles-money.png",
-  moneyPile: "/landing/bubbles-money-group.png",
-  building: "/contest/bubbles-under-construction.png",
-  shy: "/entry/no-votes-bubbles.png",
-};
 
 const BUBBLES_SIZE_PX = 72;
 const COPY_GAP_PX = 16;
@@ -29,7 +22,7 @@ const BubblesGuide: FC<BubblesGuideProps> = ({ step }) => {
   return (
     <div className="flex h-full items-center" style={{ gap: COPY_GAP_PX }}>
       <motion.img
-        src={POSE_SRC[step.pose]}
+        src={BUBBLES_POSE_SRC[step.pose]}
         alt=""
         draggable={false}
         width={BUBBLES_SIZE_PX}
