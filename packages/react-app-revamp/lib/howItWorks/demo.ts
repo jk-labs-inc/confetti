@@ -2,6 +2,7 @@ import { convertToChartData } from "@hooks/usePriceCurveChartData";
 import { PriceCurveType } from "@hooks/useDeployContest/types";
 import type { PricePoint } from "lib/priceCurve/types";
 import { calculateExponentialMultiple, generatePricePointsForType } from "lib/priceCurve";
+import { STORY_PHOTO_SRC } from "lib/howItWorks/images";
 import { demoPushFillAmount, projectDemoVote } from "lib/howItWorks/projections";
 import { rankByVotes } from "lib/howItWorks/rank";
 import type { DemoDeposit, DemoDollars, DemoEntry, DemoScript, DemoVoteScenario } from "lib/howItWorks/types";
@@ -31,9 +32,9 @@ const STORY_LEADER_ID = "cool-cat";
 const STORY_UNDERDOG_ID = "royal-floof";
 
 const ENTRY_SEEDS: readonly Omit<DemoEntry, "votes" | "rank">[] = [
-  { id: "cool-cat", name: "cool cat", photoSrc: "/how-it-works/cool-cat.jpg", startVotes: 240000 },
+  { id: "cool-cat", name: "cool cat", photoSrc: STORY_PHOTO_SRC.leader, startVotes: 240000 },
   { id: "banana-pup", name: "banana pup", photoSrc: "/how-it-works/banana-pup.jpg", startVotes: 170000 },
-  { id: "royal-floof", name: "royal floof", photoSrc: "/how-it-works/royal-floof.jpg", startVotes: 95000 },
+  { id: "royal-floof", name: "royal floof", photoSrc: STORY_PHOTO_SRC.underdog, startVotes: 95000 },
 ];
 
 const LEADER_VOTERS = [
