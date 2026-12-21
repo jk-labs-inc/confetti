@@ -7274,10 +7274,10 @@
   resolved "https://registry.yarnpkg.com/@vanilla-extract/sprinkles/-/sprinkles-1.6.1.tgz#2c8a832757a0d8104dc6bd5d961db2c70d1dbdcb"
   integrity sha512-N/RGKwGAAidBupZ436RpuweRQHEFGU+mvAqBo8PRMAjJEmHoPDttV8RObaMLrJHWLqvX+XUMinHUnD0hFRQISw==
 
-"@vercel/error-utils@2.2.2":
-  version "2.2.2"
-  resolved "https://registry.yarnpkg.com/@vercel/error-utils/-/error-utils-2.2.2.tgz#43b903aaa8765103f0e201ffda9399cfa1491517"
-  integrity sha512-/9u0e2pRp3KlBb3xOH6Al/UsK8EazxmsDYgrba7Byx3hJXLirJuF4MQBlFHc+NLBXgD/aun4OeS+9D5gyd9nqQ==
+"@vercel/error-utils@2.2.5":
+  version "2.2.5"
+  resolved "https://registry.yarnpkg.com/@vercel/error-utils/-/error-utils-2.2.5.tgz#955ea0a82145b30d7be2f75df731d2a97ada54ac"
+  integrity sha512-Vo/ZS7iWasNnB3dym43NkltCc8l2KkmAfxj/0gq1JO5ifGqacy0lal8eR2PRCyAm4DL31vC8DhcqO9Q6kyqz4g==
 
 "@vercel/nft@1.11.2":
   version "1.11.2"
@@ -7297,18 +7297,18 @@
     picomatch "^4.0.4"
     resolve-from "^5.0.0"
 
-"@vercel/node@40.0.0":
-  version "40.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/node/-/node-40.0.0.tgz#22a68c1945964a9fade9b63823cb9f3b9f55c8ca"
-  integrity sha512-nXgvrm9tY6dhfTILLFhrHgBHnTyacFXm7JI/ysFe6mowkzdhRkXrlRfIuQdi0esGYcFdmrbXfMUXgGL46cM70Q==
+"@vercel/node@42.0.2":
+  version "42.0.2"
+  resolved "https://registry.yarnpkg.com/@vercel/node/-/node-42.0.2.tgz#cf5267c27ad42c83090bfbee458e24d31d112a39"
+  integrity sha512-pX+xU9/10v/O6qvab33NnxwJuJB8oqQK5GGZbIKwmVHKVchaGFOhkE+EJR7fXhuE2R2swiq20b3jfwMKidHfew==
   dependencies:
     "@edge-runtime/node-utils" "2.3.0"
     "@edge-runtime/primitives" "4.1.0"
     "@edge-runtime/vm" "3.2.0"
     "@types/node" "22.19.19"
-    "@vercel/error-utils" "2.2.2"
+    "@vercel/error-utils" "2.2.5"
     "@vercel/nft" "1.11.2"
-    "@vercel/static-config" "3.4.5"
+    "@vercel/static-config" "3.4.8"
     async-listen "3.0.0"
     cjs-module-lexer "1.2.3"
     edge-runtime "2.5.9"
@@ -7324,10 +7324,10 @@
     typescript "npm:typescript@5.9.3"
     undici "5.28.4"
 
-"@vercel/static-config@3.4.5":
-  version "3.4.5"
-  resolved "https://registry.yarnpkg.com/@vercel/static-config/-/static-config-3.4.5.tgz#d57c1f1080765a3b602b2ee0c176c36c818085a4"
-  integrity sha512-j8hKQOVSuNqcjb05kixrxBYFd3npSCm5nNjQ6nypjYSXAhdgvNI04Qj9Sxp8OnUdaELuTVbl8L4/5bUViBjhiQ==
+"@vercel/static-config@3.4.8":
+  version "3.4.8"
+  resolved "https://registry.yarnpkg.com/@vercel/static-config/-/static-config-3.4.8.tgz#4d651639874537271620fb6372593d1c72f86c5c"
+  integrity sha512-kMmEIelEpeGBYsi1wrlPiVtxMjmsueksuXTxSfJov3QNnoQ8FYI7MePRASgjcufNljDi5dt/W4CSpG0rYE2K0A==
   dependencies:
     ajv "8.6.3"
     json-schema-to-ts "1.6.4"
