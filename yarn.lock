@@ -3102,10 +3102,10 @@
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.12.tgz#afefe785949f16ac4cdd1e695935a321572dd56a"
   integrity sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==
 
-"@fun-xyz/fiat-contract@0.80.0":
-  version "0.80.0"
-  resolved "https://registry.yarnpkg.com/@fun-xyz/fiat-contract/-/fiat-contract-0.80.0.tgz#4e72e0d6dfe58e35b22e77a839fcd6e8e1605eb6"
-  integrity sha512-9IjIUz1oXuGCfy+QQnTSw1aZbiSNGF+88LUPFAi9AHh6J/V/yQ07ATsPj1sll6wDKg97ANZKZP+uv0pIM2yYIw==
+"@fun-xyz/fiat-contract@0.82.0":
+  version "0.82.0"
+  resolved "https://registry.yarnpkg.com/@fun-xyz/fiat-contract/-/fiat-contract-0.82.0.tgz#65d4604d5108a1f0cdce617ead07c8917f6cec64"
+  integrity sha512-yLgBMM8S4pEximX5KVn0UYJ9Ta5RB/ntcJuX3Zhoi3q+eDbjTmnV6mn+T8CNsxOzpUyJjm0pP8v9tPFAF6dH6w==
 
 "@funkit/api-base@11.3.1":
   version "11.3.1"
@@ -3120,12 +3120,12 @@
   resolved "https://registry.yarnpkg.com/@funkit/chains/-/chains-3.0.1.tgz#4a04c4f775d0b234462212a60c8722958eab252b"
   integrity sha512-/w9GczrHGlzSlaDRDptkksA0iaAI8103uaSE2v6MECIQ4+eypknpNZcw7+T465khDVO8diIsWejDpFA3bUqX5Q==
 
-"@funkit/connect-core@20.0.0":
-  version "20.0.0"
-  resolved "https://registry.yarnpkg.com/@funkit/connect-core/-/connect-core-20.0.0.tgz#9ba6642f59bf76209dd841ec25856636b4cbcd9a"
-  integrity sha512-zdc0Qbrdeg3uNTeBz64FBQQfT79auCVkmWDXpiKG7ZmDJ5ogEHB+uGwGY2ZAuwGFS5zBVN65vX1yF+5WmlXMcQ==
+"@funkit/connect-core@20.1.0":
+  version "20.1.0"
+  resolved "https://registry.yarnpkg.com/@funkit/connect-core/-/connect-core-20.1.0.tgz#ad3d4c05b05aff760809152d41863538619de14d"
+  integrity sha512-HSj26OmO9lDoFH3ub9CCDGOc2F8kOUFCZjiaMY0m/2YzUVimi8J94dyln3vwZPA9XaezhdokokTJwkxpG18Xng==
   dependencies:
-    "@fun-xyz/fiat-contract" "0.80.0"
+    "@fun-xyz/fiat-contract" "0.82.0"
     "@funkit/api-base" "11.3.1"
     "@funkit/chains" "3.0.1"
     "@funkit/fun-relay" "4.3.1"
@@ -3136,10 +3136,10 @@
     libphonenumber-js "1.13.6"
     uuid "^11.1.1"
 
-"@funkit/connect@13.6.0":
-  version "13.6.0"
-  resolved "https://registry.yarnpkg.com/@funkit/connect/-/connect-13.6.0.tgz#e9432f72fb39839b58811c46a21eb44bacce08be"
-  integrity sha512-WSUqfs525qQ1KSP/sNBKJLcYaNT4s/Y6VDT16+I/mvpITVZnySzCZRIlo0I11+NBVq4G9gWkDAER654FFDJaLg==
+"@funkit/connect@13.6.1":
+  version "13.6.1"
+  resolved "https://registry.yarnpkg.com/@funkit/connect/-/connect-13.6.1.tgz#89045ec6a244c23696e68c4b62938b2355059012"
+  integrity sha512-/cMFU9qpRks4HhoYs72Cfmcf94e3NUMdZ/sKhJlaGJVlnD/SzZumCQ1WntmgIDj2Ft4pa8hQANTCC4zfG7i4Bw==
   dependencies:
     "@aave-dao/aave-address-book" "4.54.0"
     "@aave/client" "0.9.3"
@@ -3147,7 +3147,7 @@
     "@datadog/browser-logs" "5.22.0"
     "@funkit/api-base" "11.3.1"
     "@funkit/chains" "3.0.1"
-    "@funkit/connect-core" "20.0.0"
+    "@funkit/connect-core" "20.1.0"
     "@funkit/fun-relay" "4.3.1"
     "@funkit/utils" "5.1.4"
     "@moonpay/platform-sdk-web" "1.31.1"
