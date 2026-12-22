@@ -12429,10 +12429,10 @@ ox@0.14.7:
     abitype "^1.2.3"
     eventemitter3 "5.0.1"
 
-ox@0.16.7:
-  version "0.16.7"
-  resolved "https://registry.yarnpkg.com/ox/-/ox-0.16.7.tgz#f6a5682df84ab68a46d8ebe8555f314a65822efe"
-  integrity sha512-jBxtEv+XdXahtWG9J2Rb+kgqFixNY/d2WahAfOhqrMLQ59x9AazQkq8bsV3JbvY0YCiQIzHWiKS6pYn3tPKqyw==
+ox@0.16.9:
+  version "0.16.9"
+  resolved "https://registry.yarnpkg.com/ox/-/ox-0.16.9.tgz#ce3b59e39f09e475597e7bc7719a86c10ba228d4"
+  integrity sha512-uJ2EawUnUfoa3D1asTyMX3Q2lxyY8yn43Vxq6Ch1c46OUrgpRdQt109so/uIDA6uXJbcUPnHjx2A7W22mMBT9g==
   dependencies:
     "@adraffy/ens-normalize" "^1.11.0"
     "@noble/ciphers" "^1.3.0"
@@ -14923,10 +14923,10 @@ victory-vendor@^36.6.8:
     d3-time "^3.0.0"
     d3-timer "^3.0.1"
 
-viem@2.58.14:
-  version "2.58.14"
-  resolved "https://registry.yarnpkg.com/viem/-/viem-2.58.14.tgz#7b91e9719dcc1eb96513d7516b6e1c44f287b232"
-  integrity sha512-yPGwlHuYBa1cSAURpQ8wIvShpCkp3fvpoOHqk+WmoeS0xopckS9Jzu2GnJGeirD9v/rFw8Aro+v73+msz4RlMA==
+viem@2.58.15:
+  version "2.58.15"
+  resolved "https://registry.yarnpkg.com/viem/-/viem-2.58.15.tgz#d89d1f3e2ab7225c9551f9764ef540fde7f408d0"
+  integrity sha512-BJdchHq35RnEjJ6dkjzPQonh55do+Xa3GST77ZZKNhzuu6UEKAvir95ApNc94WQzJ8+Rv5KT6CeYWMcSkSXE4g==
   dependencies:
     "@noble/curves" "1.9.1"
     "@noble/hashes" "1.8.0"
@@ -14934,7 +14934,7 @@ viem@2.58.14:
     "@scure/bip39" "1.6.0"
     abitype "1.2.3"
     isows "1.0.7"
-    ox "0.16.7"
+    ox "0.16.9"
     ws "8.23.1"
 
 viem@>=2.37.9, viem@^2.23.15, viem@^2.27.2:
