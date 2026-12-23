@@ -101,7 +101,7 @@
     "tailwindcss": "4.3.5",
     "ts-node": "10.9.2",
     "typescript": "6.0.3",
-    "underscore": "1.13.8",
+    "underscore": "1.13.9",
     "uuid": "14.0.3",
     "vaul": "1.1.2",
     "viem": "2.58.15",
