@@ -3107,10 +3107,10 @@
   resolved "https://registry.yarnpkg.com/@fun-xyz/fiat-contract/-/fiat-contract-0.82.0.tgz#65d4604d5108a1f0cdce617ead07c8917f6cec64"
   integrity sha512-yLgBMM8S4pEximX5KVn0UYJ9Ta5RB/ntcJuX3Zhoi3q+eDbjTmnV6mn+T8CNsxOzpUyJjm0pP8v9tPFAF6dH6w==
 
-"@funkit/api-base@11.3.1":
-  version "11.3.1"
-  resolved "https://registry.yarnpkg.com/@funkit/api-base/-/api-base-11.3.1.tgz#ee7dec348f468d5f11ca55110c359b8544d747bc"
-  integrity sha512-Yqvb6POVHrzUE5yJjAO5Z3F9HqdKFL9rSnuIyVs/rJBobtkIGM8F/CD6BAhQvP5QPA1809nkDtxcskPaL600BQ==
+"@funkit/api-base@11.3.2":
+  version "11.3.2"
+  resolved "https://registry.yarnpkg.com/@funkit/api-base/-/api-base-11.3.2.tgz#ddbbcc68ee10b6fab38dc3603973a9ada3fec644"
+  integrity sha512-1EaCC/vompVN2Fl4LM4gCQ6SGScAxar9fl6L3deHdI7rW+QIFpKDQ0Nxvdhkn8xDeX25Uvltnrn4B4861OLboA==
   dependencies:
     "@funkit/utils" "5.1.4"
     "@lifeomic/attempt" "^3.1.0"
@@ -3120,13 +3120,13 @@
   resolved "https://registry.yarnpkg.com/@funkit/chains/-/chains-3.0.1.tgz#4a04c4f775d0b234462212a60c8722958eab252b"
   integrity sha512-/w9GczrHGlzSlaDRDptkksA0iaAI8103uaSE2v6MECIQ4+eypknpNZcw7+T465khDVO8diIsWejDpFA3bUqX5Q==
 
-"@funkit/connect-core@20.1.0":
-  version "20.1.0"
-  resolved "https://registry.yarnpkg.com/@funkit/connect-core/-/connect-core-20.1.0.tgz#ad3d4c05b05aff760809152d41863538619de14d"
-  integrity sha512-HSj26OmO9lDoFH3ub9CCDGOc2F8kOUFCZjiaMY0m/2YzUVimi8J94dyln3vwZPA9XaezhdokokTJwkxpG18Xng==
+"@funkit/connect-core@20.2.0":
+  version "20.2.0"
+  resolved "https://registry.yarnpkg.com/@funkit/connect-core/-/connect-core-20.2.0.tgz#d256ae12371ed57db28915f9def255fea69baddf"
+  integrity sha512-ZxM5u7TYih+gGBxbe0qSMh+kISwSlCmBJBt/EJx5yiupg99bP96DEfsPPq+Eh4Vq5m8qypFXJtbftsVKVPiXXQ==
   dependencies:
     "@fun-xyz/fiat-contract" "0.82.0"
-    "@funkit/api-base" "11.3.1"
+    "@funkit/api-base" "11.3.2"
     "@funkit/chains" "3.0.1"
     "@funkit/fun-relay" "4.3.1"
     "@funkit/utils" "5.1.4"
@@ -3136,18 +3136,18 @@
     libphonenumber-js "1.13.6"
     uuid "^11.1.1"
 
-"@funkit/connect@13.6.1":
-  version "13.6.1"
-  resolved "https://registry.yarnpkg.com/@funkit/connect/-/connect-13.6.1.tgz#89045ec6a244c23696e68c4b62938b2355059012"
-  integrity sha512-/cMFU9qpRks4HhoYs72Cfmcf94e3NUMdZ/sKhJlaGJVlnD/SzZumCQ1WntmgIDj2Ft4pa8hQANTCC4zfG7i4Bw==
+"@funkit/connect@13.6.2":
+  version "13.6.2"
+  resolved "https://registry.yarnpkg.com/@funkit/connect/-/connect-13.6.2.tgz#33b675dde2ca3839604d2d09d17057f6fa2b2d85"
+  integrity sha512-/A1RyeaIPVPL4oYzlBqDHRhiD0sly8auQENiOEcGPqndw61AMs5wyO2qUHkWWRq3qPmAEeLHqbVdditdSj2seg==
   dependencies:
     "@aave-dao/aave-address-book" "4.54.0"
     "@aave/client" "0.9.3"
     "@basis-theory/react-elements" "3.3.0"
     "@datadog/browser-logs" "5.22.0"
-    "@funkit/api-base" "11.3.1"
+    "@funkit/api-base" "11.3.2"
     "@funkit/chains" "3.0.1"
-    "@funkit/connect-core" "20.1.0"
+    "@funkit/connect-core" "20.2.0"
     "@funkit/fun-relay" "4.3.1"
     "@funkit/utils" "5.1.4"
     "@moonpay/platform-sdk-web" "1.31.1"
@@ -12192,10 +12192,10 @@ node-gyp-build@^4.2.2, node-gyp-build@^4.3.0:
   resolved "https://registry.yarnpkg.com/node-gyp-build/-/node-gyp-build-4.8.4.tgz#8a70ee85464ae52327772a90d66c6077a900cfc8"
   integrity sha512-LA4ZjwlnUblHVgq0oBF3Jl/6h/Nvs5fzBLwdEF4nuxnFdsfajde4WfxtJr3CaiH+F6ewcIB/q4jQ4UzPyid+CQ==
 
-node-html-parser@9.0.22:
-  version "9.0.22"
-  resolved "https://registry.yarnpkg.com/node-html-parser/-/node-html-parser-9.0.22.tgz#c139fa12b364216fb3c1ece6fff350bf3d6f25ce"
-  integrity sha512-R7HD3fEyVwkK7bTGYVEZSJF6XhTOvshPDSenuDVv7wDqXlnGxddVsyT3KkWFneKuTX0n2jnru3Hq01xEDbEPXA==
+node-html-parser@9.0.23:
+  version "9.0.23"
+  resolved "https://registry.yarnpkg.com/node-html-parser/-/node-html-parser-9.0.23.tgz#0392580e76e6ddedbc1f5ccd0a1bb6087669a798"
+  integrity sha512-5t+g1EGzbto02ToRw0L7F1dqHunnGrhO5hoYFf8lJpPbvUApD2YhWCsX2VzEWz5GikEgFBQ0PvpLBcTnfC8F/g==
   dependencies:
     css-select "^7.0.0"
     entities "^8.0.0"
@@ -12424,21 +12424,6 @@ ox@0.14.7:
     "@noble/ciphers" "^1.3.0"
     "@noble/curves" "1.9.1"
     "@noble/hashes" "^1.8.0"
-    "@scure/bip32" "^1.7.0"
-    "@scure/bip39" "^1.6.0"
-    abitype "^1.2.3"
-    eventemitter3 "5.0.1"
-
-ox@0.16.9:
-  version "0.16.9"
-  resolved "https://registry.yarnpkg.com/ox/-/ox-0.16.9.tgz#ce3b59e39f09e475597e7bc7719a86c10ba228d4"
-  integrity sha512-uJ2EawUnUfoa3D1asTyMX3Q2lxyY8yn43Vxq6Ch1c46OUrgpRdQt109so/uIDA6uXJbcUPnHjx2A7W22mMBT9g==
-  dependencies:
-    "@adraffy/ens-normalize" "^1.11.0"
-    "@noble/ciphers" "^1.3.0"
-    "@noble/curves" "1.9.1"
-    "@noble/hashes" "^1.8.0"
-    "@noble/post-quantum" "0.4.1"
     "@scure/bip32" "^1.7.0"
     "@scure/bip39" "^1.6.0"
     abitype "^1.2.3"
@@ -14652,10 +14637,10 @@ uncrypto@^0.1.3:
   resolved "https://registry.yarnpkg.com/uncrypto/-/uncrypto-0.1.3.tgz#e1288d609226f2d02d8d69ee861fa20d8348ef2b"
   integrity sha512-Ql87qFHB3s/De2ClA9e0gsnS6zXG27SkTiSJwjCc9MebbfapQfuPzumMIUMi38ezPZVNFcHI9sUIepeQfw8J8Q==
 
-underscore@1.13.8:
-  version "1.13.8"
-  resolved "https://registry.yarnpkg.com/underscore/-/underscore-1.13.8.tgz#a93a21186c049dbf0e847496dba72b7bd8c1e92b"
-  integrity sha512-DXtD3ZtEQzc7M8m4cXotyHR+FAS18C64asBYY5vqZexfYryNNnDc02W4hKg3rdQuqOYas1jkseX0+nZXjTXnvQ==
+underscore@1.13.9:
+  version "1.13.9"
+  resolved "https://registry.yarnpkg.com/underscore/-/underscore-1.13.9.tgz#e1cf5fdb9079e9ec70776b0fcc24f5ff18ae39e4"
+  integrity sha512-y2RkMDBH2wfhXRMqposfjiR3ne+4MgNPEjyDYMjIdKwUv3WAjC9GrX+XMcKdZyI/GIGeXxHs530FHjERpQfuRA==
 
 undici-types@~5.26.4:
   version "5.26.5"
@@ -14923,7 +14908,7 @@ victory-vendor@^36.6.8:
     d3-time "^3.0.0"
     d3-timer "^3.0.1"
 
-viem@2.58.15:
+viem@2.58.15, viem@^2.58.8:
   version "2.58.15"
   resolved "https://registry.yarnpkg.com/viem/-/viem-2.58.15.tgz#d89d1f3e2ab7225c9551f9764ef540fde7f408d0"
   integrity sha512-BJdchHq35RnEjJ6dkjzPQonh55do+Xa3GST77ZZKNhzuu6UEKAvir95ApNc94WQzJ8+Rv5KT6CeYWMcSkSXE4g==
@@ -14978,20 +14963,6 @@ viem@^2.1.1:
     isows "1.0.7"
     ox "0.14.45"
     ws "8.21.0"
-
-viem@^2.58.8:
-  version "2.58.15"
-  resolved "https://registry.yarnpkg.com/viem/-/viem-2.58.15.tgz#d89d1f3e2ab7225c9551f9764ef540fde7f408d0"
-  integrity sha512-BJdchHq35RnEjJ6dkjzPQonh55do+Xa3GST77ZZKNhzuu6UEKAvir95ApNc94WQzJ8+Rv5KT6CeYWMcSkSXE4g==
-  dependencies:
-    "@noble/curves" "1.9.1"
-    "@noble/hashes" "1.8.0"
-    "@scure/bip32" "1.7.0"
-    "@scure/bip39" "1.6.0"
-    abitype "1.2.3"
-    isows "1.0.7"
-    ox "0.16.9"
-    ws "8.23.1"
 
 void-elements@3.1.0:
   version "3.1.0"
@@ -15077,10 +15048,10 @@ webpack-sources@^3.8.0:
   resolved "https://registry.yarnpkg.com/webpack-sources/-/webpack-sources-3.8.1.tgz#7cf75ecf24983e53725398acdf6ddfe7fa89af81"
   integrity sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==
 
-webpack@5.114.1:
-  version "5.114.1"
-  resolved "https://registry.yarnpkg.com/webpack/-/webpack-5.114.1.tgz#9f3c227ba36429fe16b93436720c475fbad9e265"
-  integrity sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg==
+webpack@5.114.3:
+  version "5.114.3"
+  resolved "https://registry.yarnpkg.com/webpack/-/webpack-5.114.3.tgz#4d474aebfd819efc77b3d707b317b13f5261c9c3"
+  integrity sha512-ydyrUjY9m0h30gKmcOnVf92RpOWejh+e+t81HrPlTIKgRNsh3pxr2HKTaq0aNQkVjakHYpLxL2KwvH27V2fNhQ==
   dependencies:
     "@types/estree" "^1.0.8"
     "@types/json-schema" "^7.0.15"
