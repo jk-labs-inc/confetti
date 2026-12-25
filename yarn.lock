@@ -3189,10 +3189,10 @@
   resolved "https://registry.yarnpkg.com/@funkit/utils/-/utils-5.1.4.tgz#f3378c72ed31d1f378984c2f15b294570c1e68aa"
   integrity sha512-dRW255W6fa5zri4xdxSWEiQcH4E2B6bE9jau83Eur+w1h0k4oh5XatrluJu6Dp9GIk4YP5T0iPJZiWSN4O/FTg==
 
-"@getbrevo/brevo@6.4.0":
-  version "6.4.0"
-  resolved "https://registry.yarnpkg.com/@getbrevo/brevo/-/brevo-6.4.0.tgz#13ba808a71771caf0ebea53f05d18bc41ef97db8"
-  integrity sha512-zdInYV7q8bis2XDVpbJLW3yJd/fHJXZhr+XcSGvetCpQLeDiTuUtlJNA4bmAI28gM78NtPqPKJuckWmuG1txIg==
+"@getbrevo/brevo@6.5.0":
+  version "6.5.0"
+  resolved "https://registry.yarnpkg.com/@getbrevo/brevo/-/brevo-6.5.0.tgz#26ffd6927b6c333c6d37df03b69af2fb89254cd6"
+  integrity sha512-fFq6bdXeB+mq4Z7uu0vXvAPy+JQ/CoHSi/RGqmKLfP0nCA1HFQnCFXlNr/aajmoi71mUONsCtuNhvQaaZIV8mw==
 
 "@getpara/core-sdk@3.33.0":
   version "3.33.0"
