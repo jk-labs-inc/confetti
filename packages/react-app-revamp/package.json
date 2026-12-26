@@ -19,7 +19,7 @@
     "@funkit/connect": "13.6.2",
     "@getbrevo/brevo": "6.5.0",
     "@getpara/evm-wallet-connectors": "3.34.0",
-    "@getpara/react-sdk-lite": "3.33.0",
+    "@getpara/react-sdk-lite": "3.34.0",
     "@headlessui/react": "2.2.10",
     "@heroicons/react": "2.2.0",
     "@lifi/widget": "4.11.0",
