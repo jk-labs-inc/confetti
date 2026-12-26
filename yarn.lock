@@ -3223,15 +3223,44 @@
     uuid "^11.1.1"
     xstate "^5.24.0"
 
-"@getpara/evm-wallet-connectors@3.33.0":
-  version "3.33.0"
-  resolved "https://registry.yarnpkg.com/@getpara/evm-wallet-connectors/-/evm-wallet-connectors-3.33.0.tgz#b2d5e2dc2c340fc3392aa8f524fbbb20f5897d47"
-  integrity sha512-PaKXKfuivhk8DsBF/TAlp7DIT+4mW/bDhfgHHSwrRbthZVxhW4tKWmxaZsLBiyZYQiBxWt6P0Mb4NGB47OVYzg==
+"@getpara/core-sdk@3.34.0":
+  version "3.34.0"
+  resolved "https://registry.yarnpkg.com/@getpara/core-sdk/-/core-sdk-3.34.0.tgz#3833c83011b40b21389d2a3c98544586a18bbb97"
+  integrity sha512-F60sQO3xxsjleOOi/jE9POe8b+DWS0a6dqRwFD2v4mijCE4j/u09pbh793zcFTGuKpb8YkUJ2fRIHa8xslLfRQ==
+  dependencies:
+    "@celo/utils" "^8.0.2"
+    "@getpara/shared" "^1.47.0"
+    "@getpara/user-management-client" "3.34.0"
+    "@noble/curves" "^1.9.7"
+    "@noble/hashes" "^1.5.0"
+    "@opentelemetry/api" "^1.9.1"
+    "@opentelemetry/context-zone" "^2.9.0"
+    "@opentelemetry/core" "^2.9.0"
+    "@opentelemetry/exporter-trace-otlp-http" "^0.220.0"
+    "@opentelemetry/instrumentation" "^0.220.0"
+    "@opentelemetry/instrumentation-xml-http-request" "^0.220.0"
+    "@opentelemetry/otlp-transformer" "^0.220.0"
+    "@opentelemetry/resources" "^2.9.0"
+    "@opentelemetry/sdk-trace-base" "^2.9.0"
+    "@opentelemetry/semantic-conventions" "^1.40.0"
+    "@scure/base" "^1.2.6"
+    "@types/node-forge" "^1.3.11"
+    axios "^1.8.4"
+    buffer "6.0.3"
+    libphonenumber-js "^1.11.7"
+    node-forge "^1.4.0"
+    uuid "^11.1.1"
+    xstate "^5.24.0"
+
+"@getpara/evm-wallet-connectors@3.34.0":
+  version "3.34.0"
+  resolved "https://registry.yarnpkg.com/@getpara/evm-wallet-connectors/-/evm-wallet-connectors-3.34.0.tgz#a859bceb27a059bc64720b7c2d6c9b0873cd9767"
+  integrity sha512-Gw4ak/N3NVJZhxpVDGAcXy4ygUNEQND2sZyDmrcD5YNdXWjjjNEgW4Tv8awNUwYiatepNlB1+wQYcWnHtftrUw==
   dependencies:
     "@coinbase/wallet-sdk" "4.3.0"
-    "@getpara/react-common" "3.33.0"
-    "@getpara/wagmi-v2-connector" "3.33.0"
-    "@getpara/web-sdk" "3.33.0"
+    "@getpara/react-common" "3.34.0"
+    "@getpara/wagmi-v2-connector" "3.34.0"
+    "@getpara/web-sdk" "3.34.0"
     "@safe-global/safe-apps-provider" "0.18.6"
     "@safe-global/safe-apps-sdk" "9.1.0"
     "@walletconnect/ethereum-provider" "2.23.0"
@@ -3245,6 +3274,14 @@
   dependencies:
     "@getpara/user-management-client" "3.33.0"
     "@getpara/web-sdk" "3.33.0"
+
+"@getpara/react-common@3.34.0":
+  version "3.34.0"
+  resolved "https://registry.yarnpkg.com/@getpara/react-common/-/react-common-3.34.0.tgz#457916e6c6a131ece8affe4178f0323894e6911b"
+  integrity sha512-YfTt+uwokK1wtfKLtMpQhnjDoDLKNdMGcU2TAUazIICbtBLI81wH7akOb+nTXVsxa9b3mBt8bjUUs+VQbLXQ2w==
+  dependencies:
+    "@getpara/user-management-client" "3.34.0"
+    "@getpara/web-sdk" "3.34.0"
 
 "@getpara/react-component-library@3.33.0":
   version "3.33.0"
@@ -3334,20 +3371,31 @@
     axios-retry "^4.5.0"
     libphonenumber-js "^1.11.7"
 
-"@getpara/viem-v2-integration@3.33.0":
-  version "3.33.0"
-  resolved "https://registry.yarnpkg.com/@getpara/viem-v2-integration/-/viem-v2-integration-3.33.0.tgz#519f592c91a22c87510fbb4d65c40d30eefbfe0a"
-  integrity sha512-Y8hkb9Kbqkmk2s5r2rb3kwH7OkJgqNUuky+Yq3nlgysv9WYSf/ijW+YpvHlyvL2r7vXIpPdyKrnbqKUCOkLdEw==
+"@getpara/user-management-client@3.34.0":
+  version "3.34.0"
+  resolved "https://registry.yarnpkg.com/@getpara/user-management-client/-/user-management-client-3.34.0.tgz#b7c8eed505e1c1ec09f35376148f69207b8d4629"
+  integrity sha512-SCi2EnViMrQzFdmvS96+02GxIM8LknmT5mD4R8Lj4tRj8CdswPaRvn4iSKvSC0+XgflKluErk1EjeuBdfAPEqg==
   dependencies:
-    "@getpara/core-sdk" "3.33.0"
+    "@getpara/shared" "^1.47.0"
+    "@opentelemetry/api" "^1.9.1"
+    axios "^1.8.4"
+    axios-retry "^4.5.0"
+    libphonenumber-js "^1.11.7"
 
-"@getpara/wagmi-v2-connector@3.33.0":
-  version "3.33.0"
-  resolved "https://registry.yarnpkg.com/@getpara/wagmi-v2-connector/-/wagmi-v2-connector-3.33.0.tgz#eba636beb9f9ea3d38739fe87ec5649525f06d4d"
-  integrity sha512-9+xAo1408fK2SSJeZjpXEzzp5jZLddff2qhNmveRFJt+1JhqNdDFFxfogSmSBABdenE0ljZn8Hn2Sxo0JtDO+Q==
+"@getpara/viem-v2-integration@3.34.0":
+  version "3.34.0"
+  resolved "https://registry.yarnpkg.com/@getpara/viem-v2-integration/-/viem-v2-integration-3.34.0.tgz#e707ffb0f8ac6be84d2a6cb9b7a25e0f227c7eec"
+  integrity sha512-P0j2RG6yQfNH2oR9mZ4I7uLZVILUG4LzqEXb74cMr7IoZ6q6jKGNbhF9Hxc0xodb1p7SjPBM1P1EhxBG7SQywA==
   dependencies:
-    "@getpara/viem-v2-integration" "3.33.0"
-    "@getpara/web-sdk" "3.33.0"
+    "@getpara/core-sdk" "3.34.0"
+
+"@getpara/wagmi-v2-connector@3.34.0":
+  version "3.34.0"
+  resolved "https://registry.yarnpkg.com/@getpara/wagmi-v2-connector/-/wagmi-v2-connector-3.34.0.tgz#40b182f8fc88449c0472767547262a93579df7fd"
+  integrity sha512-WhKrgBX9Zt5hfH2inGJrD2wuTbEuxiZZFa5Atklsgo3kbioUKKxkaezfL9Yy3asGWdwtMt+YwQRv7POLgd/GPA==
+  dependencies:
+    "@getpara/viem-v2-integration" "3.34.0"
+    "@getpara/web-sdk" "3.34.0"
     eventemitter3 "^5.0.1"
 
 "@getpara/web-sdk@3.33.0":
@@ -3357,6 +3405,21 @@
   dependencies:
     "@getpara/core-sdk" "3.33.0"
     "@getpara/user-management-client" "3.33.0"
+    "@opentelemetry/api" "^1.9.1"
+    "@scure/base" "^1.2.6"
+    buffer "6.0.3"
+    cbor-web "^9.0.2"
+    node-forge "^1.4.0"
+    ua-parser-js "^2.0.2"
+    uuid "^11.1.1"
+
+"@getpara/web-sdk@3.34.0":
+  version "3.34.0"
+  resolved "https://registry.yarnpkg.com/@getpara/web-sdk/-/web-sdk-3.34.0.tgz#87c9d554f9ea050534961aa737ea4dde09f6ea82"
+  integrity sha512-aV6wFG0KC/gh7OJYQOktOhbgj87f5846KmSyRy+V4dwsiPW4u5HhW3VGxnz+UVWxwNk7m18a5Yr/B5UdSWVPLQ==
+  dependencies:
+    "@getpara/core-sdk" "3.34.0"
+    "@getpara/user-management-client" "3.34.0"
     "@opentelemetry/api" "^1.9.1"
     "@scure/base" "^1.2.6"
     buffer "6.0.3"
